@@ -1,0 +1,18 @@
+LOGICAL kernel circuit ZZFeatureMap(reps=1, linear): ops={'p': 14, 'cx': 12, 'h': 8} depth=22
+LOGICAL kernel circuit ZFeatureMap(reps=1): ops={'h': 8, 'p': 8} depth=4
+
+ZZ main-matrix job (155 circuits) [dav7lf492g1c7398flf0]: pubs=155 physical qubits touched={(0, 1, 2, 3): 155}
+   depth min/mean/max = 73/73.0/73; two-qubit gates min/mean/max = 10/10.0/10; non-measure ops min/mean/max = 108/108.0/108
+   distinct gate-count signatures: 1; most common: {'cz': 10, 'measure': 4, 'rz': 70, 'sx': 28}
+ZZ main-matrix job (748 circuits) [dai8l8r9k43c73afmvrg]: pubs=748 physical qubits touched={(0, 1, 2, 3): 748}
+   depth min/mean/max = 73/73.0/73; two-qubit gates min/mean/max = 10/10.0/10; non-measure ops min/mean/max = 108/108.0/108
+   distinct gate-count signatures: 1; most common: {'cz': 10, 'measure': 4, 'rz': 70, 'sx': 28}
+Z ablation job (650 circuits) [davt5mlj371s73dng9hg]: pubs=650 physical qubits touched={(0, 1, 2, 3): 650}
+   depth min/mean/max = 9/9.0/9; two-qubit gates min/mean/max = 0/0.0/0; non-measure ops min/mean/max = 32/32.0/32
+   distinct gate-count signatures: 1; most common: {'measure': 4, 'rz': 24, 'sx': 8}
+
+ALLJOBS: jobs checked = 15
+ALLJOBS: distinct physical-qubit sets over all PUBs of all jobs = [(0, 1, 2, 3)]
+ALLJOBS: distinct job option dictionaries = ['{"default_shots": 1024}']
+ALLJOBS: kernel ZZ: distinct (depth, gate-count) signatures over all PUBs = 1; depths = [73]; two-qubit gate counts = [10]
+ALLJOBS: kernel Z: distinct (depth, gate-count) signatures over all PUBs = 1; depths = [9]; two-qubit gate counts = [0]

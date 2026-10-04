@@ -1,0 +1,25 @@
+split check OK: train 54 ([35, 19] ALL/AML), test 18 ([12, 6])
+
+=== Feature set: 4 PCA components (angle-scaled; the quantum model's input) ===
+RBF SVM (defaults)             test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=1.000 (no tuning)
+RBF SVM (tuned C,gamma)        test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=1.000 (best={'C': 1, 'gamma': 'scale'})
+Linear SVM (tuned C)           test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=0.982 (best={'C': 0.1})
+Logistic regression (tuned C)  test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=1.000 (best={'C': 0.1})
+k-NN (tuned k)                 test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=1.000 (best={'n_neighbors': 5})
+Random forest (500 trees)      test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=1.000 (no tuning)
+
+=== Feature set: top-40 genes (standardized) ===
+RBF SVM (defaults)             test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=1.000 (no tuning)
+RBF SVM (tuned C,gamma)        test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=1.000 (best={'C': 1, 'gamma': 'scale'})
+Linear SVM (tuned C)           test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=0.964 (best={'C': 0.01})
+Logistic regression (tuned C)  test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=1.000 (best={'C': 0.01})
+k-NN (tuned k)                 test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=1.000 (best={'n_neighbors': 5})
+Random forest (500 trees)      test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=1.000 (no tuning)
+
+=== Feature set: all 7,129 genes (standardized) ===
+RBF SVM (defaults)             test acc=0.722 (Wilson 0.491-0.875) F1=0.286 [TN=12 FP=0 FN=5 TP=1] misclassified=[5, 11, 12, 13, 15] | train CV acc=0.869 (no tuning)
+RBF SVM (tuned C,gamma)        test acc=0.778 (Wilson 0.548-0.910) F1=0.500 [TN=12 FP=0 FN=4 TP=2] misclassified=[5, 11, 12, 15] | train CV acc=0.887 (best={'C': 10, 'gamma': 'scale'})
+Linear SVM (tuned C)           test acc=0.778 (Wilson 0.548-0.910) F1=0.714 [TN=9 FP=3 FN=1 TP=5] misclassified=[0, 1, 3, 15] | train CV acc=0.835 (best={'C': 1e-05})
+Logistic regression (tuned C)  test acc=0.889 (Wilson 0.672-0.969) F1=0.800 [TN=12 FP=0 FN=2 TP=4] misclassified=[5, 15] | train CV acc=0.980 (best={'C': 0.1})
+k-NN (tuned k)                 test acc=0.778 (Wilson 0.548-0.910) F1=0.600 [TN=11 FP=1 FN=3 TP=3] misclassified=[0, 5, 11, 15] | train CV acc=0.945 (best={'n_neighbors': 1})
+Random forest (500 trees)      test acc=0.944 (Wilson 0.742-0.990) F1=0.909 [TN=12 FP=0 FN=1 TP=5] misclassified=[15] | train CV acc=0.962 (no tuning)

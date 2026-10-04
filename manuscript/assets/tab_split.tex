@@ -1,0 +1,12 @@
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Model & mean & SD & median & 2.5\% & 97.5\% & min \\
+\midrule
+Quantum kernel (scale chosen per split) & 0.931 & 0.056 & 0.944 & 0.833 & 1.000 & 0.833 \\
+Quantum kernel (fixed $s=0.05$)\textsuperscript{a} & 0.934 & 0.057 & 0.944 & 0.833 & 1.000 & 0.778 \\
+RBF SVM, defaults (4 features) & 0.963 & 0.039 & 0.944 & 0.889 & 1.000 & 0.889 \\
+RBF SVM, tuned (4 features) & 0.963 & 0.038 & 0.944 & 0.889 & 1.000 & 0.889 \\
+Logistic regression, tuned (top-40 genes) & 0.962 & 0.037 & 0.944 & 0.889 & 1.000 & 0.889 \\
+Random forest (top-40 genes) & 0.966 & 0.040 & 1.000 & 0.889 & 1.000 & 0.833 \\
+\bottomrule
+\end{tabular}

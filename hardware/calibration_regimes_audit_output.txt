@@ -1,0 +1,43 @@
+main matrix (ZZ)  dai8l8r9k43c73afmvrg circuits= 748 running_start=2026-09-11T23:11:33.247509Z calibration_in_effect=2026-09-12 08:47:09+10:00
+main matrix (ZZ)  dai8s8gmhr3c73e7fg4g circuits=   3 running_start=2026-09-11T23:26:28.165849Z calibration_in_effect=2026-09-12 08:51:05+10:00
+main matrix (ZZ)  dai90qgmhr3c73e7fkig circuits= 273 running_start=2026-09-11T23:36:12.062613Z calibration_in_effect=2026-09-12 09:23:16+10:00
+main matrix (ZZ)  dai967fi3e6s738op47g circuits= 121 running_start=2026-09-11T23:47:43.361233Z calibration_in_effect=2026-09-12 09:23:16+10:00
+main matrix (ZZ)  dai980fi3e6s738op640 circuits=   3 running_start=2026-09-11T23:51:31.392384Z calibration_in_effect=2026-09-12 09:23:16+10:00
+main matrix (ZZ)  dai9bgr9k43c73afnm30 circuits= 724 running_start=2026-09-11T23:59:02.002352Z calibration_in_effect=2026-09-12 09:23:16+10:00
+main matrix (ZZ)  dai9gq1hvn6c73csuih0 circuits= 270 running_start=2026-09-12T00:10:18.244155Z calibration_in_effect=2026-09-12 09:50:02+10:00
+main matrix (ZZ)  dai9j5j9k43c73afnurg circuits=  97 running_start=2026-09-12T00:15:19.796205Z calibration_in_effect=2026-09-12 09:50:02+10:00
+main matrix (ZZ)  daia6lb9k43c73afojf0 circuits=   6 running_start=2026-09-12T00:56:54.892974Z calibration_in_effect=2026-09-12 10:35:47+10:00
+main matrix (ZZ)  daiabmphvn6c73csvg5g circuits=   3 running_start=2026-09-12T01:07:41.385463Z calibration_in_effect=2026-09-12 10:35:47+10:00
+main matrix (ZZ)  dav7lf492g1c7398flf0 circuits= 155 running_start=2026-10-01T15:22:38.929046Z calibration_in_effect=2026-10-02 00:51:29+10:00
+ablation (Z)      davt35c92g1c7399g4i0 circuits=   3 running_start=2026-10-02T15:45:26.984241Z calibration_in_effect=2026-10-03 01:02:20+10:00
+ablation (Z)      davt3mc92g1c7399g5lg circuits= 630 running_start=2026-10-02T15:46:35.047312Z calibration_in_effect=2026-10-03 01:02:20+10:00
+ablation (Z)      davt5mlj371s73dng9hg circuits= 650 running_start=2026-10-02T15:51:01.505759Z calibration_in_effect=2026-10-03 01:47:22+10:00
+ablation (Z)      davt81c92g1c7399gfc0 circuits= 148 running_start=2026-10-02T15:55:50.377261Z calibration_in_effect=2026-10-03 01:47:22+10:00
+
+=== Distinct calibration regimes ===
+main matrix (ZZ)  calibration 2026-09-12 08:47:09+10:00: 1 jobs, 748 circuits
+   T1(us) q0=293 q1=192 q2=209 q3=75 | T2(us) q0=46 q1=163 q2=226 q3=73
+   readout err q0=0.0050 q1=0.0499 q2=0.0042 q3=0.0197 | CZ err 0-1=0.0054 1-2=0.0016 2-3=0.0020
+main matrix (ZZ)  calibration 2026-09-12 08:51:05+10:00: 1 jobs, 3 circuits
+   T1(us) q0=293 q1=192 q2=209 q3=75 | T2(us) q0=46 q1=163 q2=226 q3=73
+   readout err q0=0.0050 q1=0.0499 q2=0.0042 q3=0.0197 | CZ err 0-1=0.0054 1-2=0.0016 2-3=0.0020
+main matrix (ZZ)  calibration 2026-09-12 09:23:16+10:00: 4 jobs, 1121 circuits
+   T1(us) q0=293 q1=192 q2=209 q3=75 | T2(us) q0=46 q1=163 q2=226 q3=73
+   readout err q0=0.0027 q1=0.0137 q2=0.0117 q3=0.0146 | CZ err 0-1=0.0054 1-2=0.0016 2-3=0.0020
+main matrix (ZZ)  calibration 2026-09-12 09:50:02+10:00: 2 jobs, 367 circuits
+   T1(us) q0=293 q1=192 q2=209 q3=75 | T2(us) q0=46 q1=163 q2=226 q3=73
+   readout err q0=0.0027 q1=0.0137 q2=0.0117 q3=0.0146 | CZ err 0-1=0.0054 1-2=0.0016 2-3=0.0020
+main matrix (ZZ)  calibration 2026-09-12 10:35:47+10:00: 2 jobs, 9 circuits
+   T1(us) q0=58 q1=166 q2=265 q3=369 | T2(us) q0=34 q1=145 q2=333 q3=337
+   readout err q0=0.0027 q1=0.0137 q2=0.0117 q3=0.0146 | CZ err 0-1=0.0054 1-2=0.0016 2-3=0.0020
+main matrix (ZZ)  calibration 2026-10-02 00:51:29+10:00: 1 jobs, 155 circuits
+   T1(us) q0=202 q1=183 q2=337 q3=196 | T2(us) q0=31 q1=145 q2=143 q3=142
+   readout err q0=0.0037 q1=0.0034 q2=0.0042 q3=0.0074 | CZ err 0-1=0.0032 1-2=0.0012 2-3=0.0013
+ablation (Z)      calibration 2026-10-03 01:02:20+10:00: 2 jobs, 633 circuits
+   T1(us) q0=278 q1=216 q2=347 q3=188 | T2(us) q0=48 q1=159 q2=399 q3=194
+   readout err q0=0.0046 q1=0.1753 q2=0.0056 q3=0.0127 | CZ err 0-1=0.0038 1-2=0.0012 2-3=0.0015
+ablation (Z)      calibration 2026-10-03 01:47:22+10:00: 2 jobs, 798 circuits
+   T1(us) q0=278 q1=216 q2=347 q3=188 | T2(us) q0=48 q1=159 q2=399 q3=194
+   readout err q0=0.0040 q1=0.0055 q2=0.0043 q3=0.0106 | CZ err 0-1=0.0038 1-2=0.0012 2-3=0.0015
+
+TOTAL distinct calibration timestamps: 8; main-matrix regimes: 6; ablation regimes: 2

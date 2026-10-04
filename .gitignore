@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# credentials and local configuration: never commit
+.env
+*.env
+qiskit-ibm.json
+*.key
+*.pem
+
+# build products
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.zip
+
+# input data (not redistributed) and files generated from it by main_reproduction/01_load_data.py
+data_set_ALL_AML_*.csv
+actual.csv
+expression_log.csv
+labels.csv

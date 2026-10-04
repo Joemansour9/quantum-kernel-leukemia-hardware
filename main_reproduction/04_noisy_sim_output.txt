@@ -1,0 +1,18 @@
+Loaded saved noise model: backend=ibm_marrakesh calibration_last_update=2026-10-03 03:44:42+10:00 pulled_at=2026-10-03T03:55:54.947375+10:00
+Physical qubits used by the transpiled circuit (first kernel entry): [0, 1, 2, 3]
+Computing noisy kernel matrices (1024 shots/entry, simulator seed 12345; simulated shots, no hardware minutes)...
+
+=== Noisy simulator (ibm_marrakesh calibration last updated 2026-10-03 03:44:42+10:00) ===
+angle scale 0.05; Accuracy: 0.944, F1: 0.909
+              precision    recall  f1-score   support
+
+         ALL       0.92      1.00      0.96        12
+         AML       1.00      0.83      0.91         6
+
+    accuracy                           0.94        18
+   macro avg       0.96      0.92      0.93        18
+weighted avg       0.95      0.94      0.94        18
+
+Train block off-diagonal vs exact noiseless kernel: mean |diff| = 0.0283, max |diff| = 0.0829
+Exact noiseless test acc/F1 from saved kernels: 0.944/0.909; noisy minus exact: acc +0.000, F1 +0.000
+Full three-way kernel comparison: see 10_three_way_comparison.py

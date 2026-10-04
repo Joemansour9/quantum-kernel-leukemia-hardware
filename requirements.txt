@@ -1,0 +1,11 @@
+# Versions used for all saved outputs (Python 3.13.9, Windows 11; see main_reproduction/ENVIRONMENT.txt).
+# qiskit-ibm-runtime is imported at the top of 04 and 09 even in offline mode; an IBM account is needed only to pull calibration or submit jobs.
+qiskit==2.4.1
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.47.0
+qiskit-machine-learning==0.9.0
+scikit-learn==1.7.2
+numpy==2.3.5
+scipy==1.16.3
+pandas==2.3.3
+matplotlib==3.10.6

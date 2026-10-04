@@ -1,0 +1,7 @@
+# no line-ending conversion: a checkout is byte-identical to the committed files, so SHA256SUMS.txt holds on every platform
+* -text
+*.npy binary
+*.pkl binary
+*.pdf binary
+*.eps binary
+*.png binary

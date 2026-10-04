@@ -1,0 +1,27 @@
+=== Per job: deviation of hardware kernel entries from the exact kernel ===
+kernel job                       n calibration in effect      q1 readout  mean(hw-exact)  mean|dev|  shot-only
+ZZ     dai8l8r9k43c73afmvrg    748 2026-09-12 08:47:09+10:00      0.0499         -0.0377     0.0383     0.0104
+ZZ     dai8s8gmhr3c73e7fg4g      3 2026-09-12 08:51:05+10:00      0.0499         -0.0317     0.0317     0.0102
+ZZ     dai90qgmhr3c73e7fkig    273 2026-09-12 09:23:16+10:00      0.0137         -0.0282     0.0297     0.0101
+ZZ     dai967fi3e6s738op47g    121 2026-09-12 09:23:16+10:00      0.0137         -0.0400     0.0401     0.0104
+ZZ     dai980fi3e6s738op640      3 2026-09-12 09:23:16+10:00      0.0137         -0.0380     0.0380     0.0120
+ZZ     dai9bgr9k43c73afnm30    724 2026-09-12 09:23:16+10:00      0.0137         -0.0352     0.0361     0.0104
+ZZ     dai9gq1hvn6c73csuih0    270 2026-09-12 09:50:02+10:00      0.0137         -0.0377     0.0390     0.0101
+ZZ     dai9j5j9k43c73afnurg     97 2026-09-12 09:50:02+10:00      0.0137         -0.0286     0.0299     0.0104
+ZZ     daia6lb9k43c73afojf0      6 2026-09-12 10:35:47+10:00      0.0137         -0.0300     0.0300     0.0104
+ZZ     daiabmphvn6c73csvg5g      3 2026-09-12 10:35:47+10:00      0.0137         -0.0355     0.0403     0.0121
+ZZ     dav7lf492g1c7398flf0    155 2026-10-02 00:51:29+10:00      0.0034         -0.0373     0.0380     0.0107
+Z      davt35c92g1c7399g4i0      3 2026-10-03 01:02:20+10:00      0.1753         -0.0206     0.0206     0.0046
+Z      davt3mc92g1c7399g5lg    630 2026-10-03 01:02:20+10:00      0.1753         -0.0200     0.0201     0.0047
+Z      davt5mlj371s73dng9hg    650 2026-10-03 01:47:22+10:00      0.0055         -0.0219     0.0220     0.0050
+Z      davt81c92g1c7399gfc0    148 2026-10-03 01:47:22+10:00      0.0055         -0.0216     0.0216     0.0053
+
+=== Per calibration regime (circuit-weighted) ===
+ZZ  2026-09-12 08:47:09+10:00: jobs=1 circuits=748 q1 readout error=0.0499 mean(hw-exact)=-0.0377 mean|dev|=0.0383 shot-only=0.0104
+ZZ  2026-09-12 08:51:05+10:00: jobs=1 circuits=3 q1 readout error=0.0499 mean(hw-exact)=-0.0317 mean|dev|=0.0317 shot-only=0.0102
+ZZ  2026-09-12 09:23:16+10:00: jobs=4 circuits=1121 q1 readout error=0.0137 mean(hw-exact)=-0.0340 mean|dev|=0.0350 shot-only=0.0103
+ZZ  2026-09-12 09:50:02+10:00: jobs=2 circuits=367 q1 readout error=0.0137 mean(hw-exact)=-0.0353 mean|dev|=0.0366 shot-only=0.0102
+ZZ  2026-09-12 10:35:47+10:00: jobs=2 circuits=9 q1 readout error=0.0137 mean(hw-exact)=-0.0318 mean|dev|=0.0334 shot-only=0.0109
+ZZ  2026-10-02 00:51:29+10:00: jobs=1 circuits=155 q1 readout error=0.0034 mean(hw-exact)=-0.0373 mean|dev|=0.0380 shot-only=0.0107
+Z   2026-10-03 01:02:20+10:00: jobs=2 circuits=633 q1 readout error=0.1753 mean(hw-exact)=-0.0200 mean|dev|=0.0201 shot-only=0.0047
+Z   2026-10-03 01:47:22+10:00: jobs=2 circuits=798 q1 readout error=0.0055 mean(hw-exact)=-0.0219 mean|dev|=0.0219 shot-only=0.0050

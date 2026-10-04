@@ -1,0 +1,11 @@
+# Environment used for all outputs in this folder (captured 2026-10-03)
+python 3.13.9 (Windows 11)
+qiskit==2.4.1
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.47.0
+qiskit-machine-learning==0.9.0
+scikit-learn==1.7.2
+numpy==2.3.5
+scipy==1.16.3
+pandas==2.3.3
+hardware: IBM Quantum ibm_marrakesh (156 qubits per hardware/calibration/noise_model_04_2026-10-03_meta.json), open-plan instances; qubits 0-3 used

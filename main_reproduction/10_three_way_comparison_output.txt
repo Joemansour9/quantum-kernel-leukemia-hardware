@@ -1,0 +1,30 @@
+angle scale = 0.05; regenerated exact kernel vs saved K_train_ideal_scale005.npy: max|diff| = 0.00e+00
+
+=== Test-set performance (n_test = 18) ===
+exact noiseless   acc=0.944 (Wilson 95% CI 0.742-0.990) f1=0.909 confusion[ALL/AML: TN=12 FP=0 FN=1 TP=5]
+noisy simulation  acc=0.944 (Wilson 95% CI 0.742-0.990) f1=0.909 confusion[ALL/AML: TN=12 FP=0 FN=1 TP=5]
+real hardware     acc=0.944 (Wilson 95% CI 0.742-0.990) f1=0.909 confusion[ALL/AML: TN=12 FP=0 FN=1 TP=5]
+identical predictions, exact noiseless vs noisy simulation: 18/18
+identical predictions, exact noiseless vs real hardware: 18/18
+identical predictions, noisy simulation vs real hardware: 18/18
+misclassified test indices: {'exact noiseless': [15], 'noisy simulation': [15], 'real hardware': [15]}
+
+=== Kernel statistics, train block off-diagonal (54x54, n_pairs = 2862) ===
+exact noiseless   mean=0.5407 std=0.2563
+noisy simulation  mean=0.5135 std=0.2425
+real hardware     mean=0.5052 std=0.2385
+
+=== Deviation from exact noiseless kernel (train block off-diag) ===
+noisy simulation  mean|diff|=0.0283 max|diff|=0.0829 | shot-noise-only expected mean|diff|=0.0104
+real hardware     mean|diff|=0.0363 max|diff|=0.0941 | shot-noise-only expected mean|diff|=0.0104
+hardware vs noisy sim (both sampled): mean|diff|=0.0169 max|diff|=0.0830 | shot-noise-only expected mean|diff|=0.0147
+
+=== Deviation from exact noiseless kernel (test block, all 972 entries) ===
+noisy simulation  mean|diff|=0.0293 max|diff|=0.0770 | shot-noise-only expected mean|diff|=0.0102
+real hardware     mean|diff|=0.0367 max|diff|=0.0969 | shot-noise-only expected mean|diff|=0.0102
+
+Paired mean (hardware - noisy sim), train off-diag: -0.0083 (naive SE treating pairs as independent: 0.0004; pairs share circuits/samples, so indicative only)
+
+Signed mean (sampled - exact), train off-diag [bias direction]:
+noisy simulation  -0.0272
+real hardware     -0.0355

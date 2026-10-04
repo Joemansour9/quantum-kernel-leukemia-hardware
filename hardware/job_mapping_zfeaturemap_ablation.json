@@ -1,0 +1,63 @@
+{
+ "experiment": "ZFeatureMap (no entanglement) train-train kernel on real hardware, entanglement ablation vs K_train_hardware_full.npy",
+ "feature_map": "ZFeatureMap(reps=1)",
+ "angle_scale": 0.05,
+ "jobs": [
+  {
+   "job_id": "davt35c92g1c7399g4i0",
+   "account": "default-ibm-cloud",
+   "tag": "project7-ablation-zfm-default_ibm_cloud-w3-train_train-pairs0-3",
+   "tag_verified": true,
+   "n_circuits": 3,
+   "completed_pairs_rows": [
+    0,
+    3
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 1024,
+   "script": "08_ablation_zfeaturemap_hardware.py --submit --n-circuits 3 --window 3 --account default-ibm-cloud"
+  },
+  {
+   "job_id": "davt3mc92g1c7399g5lg",
+   "account": "personal",
+   "tag": "project7-ablation-zfm-personal-w3-train_train-pairs3-633",
+   "tag_verified": true,
+   "n_circuits": 630,
+   "completed_pairs_rows": [
+    3,
+    633
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 1024,
+   "script": "08_ablation_zfeaturemap_hardware.py --submit --n-circuits 630 --window 3 --account personal"
+  },
+  {
+   "job_id": "davt5mlj371s73dng9hg",
+   "account": "default-ibm-cloud",
+   "tag": "project7-ablation-zfm-default_ibm_cloud-w3-train_train-pairs633-1283",
+   "tag_verified": true,
+   "n_circuits": 650,
+   "completed_pairs_rows": [
+    633,
+    1283
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 1024,
+   "script": "08_ablation_zfeaturemap_hardware.py --submit --n-circuits 650 --window 3 --account default-ibm-cloud"
+  },
+  {
+   "job_id": "davt81c92g1c7399gfc0",
+   "account": "personal",
+   "tag": "project7-ablation-zfm-personal-w3-train_train-pairs1283-1431",
+   "tag_verified": true,
+   "n_circuits": 148,
+   "completed_pairs_rows": [
+    1283,
+    1431
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 1024,
+   "script": "08_ablation_zfeaturemap_hardware.py --submit --n-circuits 148 --window 3 --account personal"
+  }
+ ]
+}

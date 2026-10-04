@@ -1,0 +1,920 @@
+{
+ "_note": "Backend properties in effect for the final 155-pair batch (rows 2248-2403 of completed_pairs.txt), 2026-10-02.",
+ "backend": "ibm_marrakesh",
+ "query_datetime": "2026-10-02T11:25:00+10:00",
+ "actual_last_update_date": "2026-10-02T00:51:29+10:00",
+ "per_qubit": [
+  {
+   "qubit": 0,
+   "t1_us": 202.034,
+   "t2_us": 31.416,
+   "readout_error": 0.003662
+  },
+  {
+   "qubit": 1,
+   "t1_us": 182.542,
+   "t2_us": 145.421,
+   "readout_error": 0.003418
+  },
+  {
+   "qubit": 2,
+   "t1_us": 336.625,
+   "t2_us": 142.568,
+   "readout_error": 0.00415
+  },
+  {
+   "qubit": 3,
+   "t1_us": 195.613,
+   "t2_us": 141.921,
+   "readout_error": 0.007446
+  },
+  {
+   "qubit": 4,
+   "t1_us": 172.034,
+   "t2_us": 97.528,
+   "readout_error": 0.011475
+  },
+  {
+   "qubit": 5,
+   "t1_us": 222.866,
+   "t2_us": 118.827,
+   "readout_error": 0.00415
+  },
+  {
+   "qubit": 6,
+   "t1_us": 277.888,
+   "t2_us": 149.995,
+   "readout_error": 0.002441
+  },
+  {
+   "qubit": 7,
+   "t1_us": 171.871,
+   "t2_us": 79.0,
+   "readout_error": 0.014404
+  },
+  {
+   "qubit": 8,
+   "t1_us": 147.309,
+   "t2_us": 45.196,
+   "readout_error": 0.005859
+  },
+  {
+   "qubit": 9,
+   "t1_us": 155.796,
+   "t2_us": 148.792,
+   "readout_error": 0.01062
+  },
+  {
+   "qubit": 10,
+   "t1_us": 219.857,
+   "t2_us": 107.953,
+   "readout_error": 0.004272
+  },
+  {
+   "qubit": 11,
+   "t1_us": 206.537,
+   "t2_us": 104.896,
+   "readout_error": 0.194336
+  },
+  {
+   "qubit": 12,
+   "t1_us": 264.815,
+   "t2_us": 136.821,
+   "readout_error": 0.004517
+  },
+  {
+   "qubit": 13,
+   "t1_us": 178.874,
+   "t2_us": 176.343,
+   "readout_error": 0.014893
+  },
+  {
+   "qubit": 14,
+   "t1_us": 127.302,
+   "t2_us": 60.744,
+   "readout_error": 0.007324
+  },
+  {
+   "qubit": 15,
+   "t1_us": 380.339,
+   "t2_us": 46.131,
+   "readout_error": 0.004517
+  },
+  {
+   "qubit": 16,
+   "t1_us": 71.758,
+   "t2_us": 28.429,
+   "readout_error": 0.010742
+  },
+  {
+   "qubit": 17,
+   "t1_us": 118.934,
+   "t2_us": 9.422,
+   "readout_error": 0.02417
+  },
+  {
+   "qubit": 18,
+   "t1_us": 85.56,
+   "t2_us": 72.245,
+   "readout_error": 0.005615
+  },
+  {
+   "qubit": 19,
+   "t1_us": 96.33,
+   "t2_us": 51.392,
+   "readout_error": 0.009033
+  },
+  {
+   "qubit": 20,
+   "t1_us": 153.278,
+   "t2_us": 119.117,
+   "readout_error": 0.006714
+  },
+  {
+   "qubit": 21,
+   "t1_us": 203.116,
+   "t2_us": 166.33,
+   "readout_error": 0.004761
+  },
+  {
+   "qubit": 22,
+   "t1_us": 208.822,
+   "t2_us": 19.596,
+   "readout_error": 0.015747
+  },
+  {
+   "qubit": 23,
+   "t1_us": 273.169,
+   "t2_us": 184.843,
+   "readout_error": 0.445679
+  },
+  {
+   "qubit": 24,
+   "t1_us": 92.088,
+   "t2_us": 36.21,
+   "readout_error": 0.047974
+  },
+  {
+   "qubit": 25,
+   "t1_us": 104.795,
+   "t2_us": 36.118,
+   "readout_error": 0.015015
+  },
+  {
+   "qubit": 26,
+   "t1_us": 6.738,
+   "t2_us": 8.156,
+   "readout_error": 0.095337
+  },
+  {
+   "qubit": 27,
+   "t1_us": 175.271,
+   "t2_us": 111.094,
+   "readout_error": 0.034546
+  },
+  {
+   "qubit": 28,
+   "t1_us": 137.98,
+   "t2_us": 117.903,
+   "readout_error": 0.022827
+  },
+  {
+   "qubit": 29,
+   "t1_us": 58.841,
+   "t2_us": 26.481,
+   "readout_error": 0.018921
+  },
+  {
+   "qubit": 30,
+   "t1_us": 191.517,
+   "t2_us": 49.268,
+   "readout_error": 0.004639
+  },
+  {
+   "qubit": 31,
+   "t1_us": 105.742,
+   "t2_us": 52.623,
+   "readout_error": 0.008667
+  },
+  {
+   "qubit": 32,
+   "t1_us": 223.27,
+   "t2_us": 46.657,
+   "readout_error": 0.032593
+  },
+  {
+   "qubit": 33,
+   "t1_us": 145.141,
+   "t2_us": 121.258,
+   "readout_error": 0.009644
+  },
+  {
+   "qubit": 34,
+   "t1_us": 202.027,
+   "t2_us": 91.036,
+   "readout_error": 0.005005
+  },
+  {
+   "qubit": 35,
+   "t1_us": 362.296,
+   "t2_us": 466.061,
+   "readout_error": 0.006958
+  },
+  {
+   "qubit": 36,
+   "t1_us": 182.833,
+   "t2_us": 63.328,
+   "readout_error": 0.018433
+  },
+  {
+   "qubit": 37,
+   "t1_us": 94.537,
+   "t2_us": 13.41,
+   "readout_error": 0.084351
+  },
+  {
+   "qubit": 38,
+   "t1_us": 87.219,
+   "t2_us": 16.208,
+   "readout_error": 0.009033
+  },
+  {
+   "qubit": 39,
+   "t1_us": 16.722,
+   "t2_us": 17.188,
+   "readout_error": 0.013672
+  },
+  {
+   "qubit": 40,
+   "t1_us": 185.938,
+   "t2_us": 86.981,
+   "readout_error": 0.007202
+  },
+  {
+   "qubit": 41,
+   "t1_us": 158.886,
+   "t2_us": 55.849,
+   "readout_error": 0.010254
+  },
+  {
+   "qubit": 42,
+   "t1_us": 92.683,
+   "t2_us": 83.809,
+   "readout_error": 0.00769
+  },
+  {
+   "qubit": 43,
+   "t1_us": 238.872,
+   "t2_us": 55.427,
+   "readout_error": 0.032593
+  },
+  {
+   "qubit": 44,
+   "t1_us": 121.56,
+   "t2_us": 106.098,
+   "readout_error": 0.009033
+  },
+  {
+   "qubit": 45,
+   "t1_us": 110.822,
+   "t2_us": 94.403,
+   "readout_error": 0.004761
+  },
+  {
+   "qubit": 46,
+   "t1_us": 197.452,
+   "t2_us": 77.211,
+   "readout_error": 0.009399
+  },
+  {
+   "qubit": 47,
+   "t1_us": 122.279,
+   "t2_us": 72.889,
+   "readout_error": 0.005005
+  },
+  {
+   "qubit": 48,
+   "t1_us": 196.166,
+   "t2_us": 257.564,
+   "readout_error": 0.042236
+  },
+  {
+   "qubit": 49,
+   "t1_us": 120.326,
+   "t2_us": 54.606,
+   "readout_error": 0.007568
+  },
+  {
+   "qubit": 50,
+   "t1_us": 167.711,
+   "t2_us": 139.555,
+   "readout_error": 0.023193
+  },
+  {
+   "qubit": 51,
+   "t1_us": 78.92,
+   "t2_us": 86.834,
+   "readout_error": 0.050903
+  },
+  {
+   "qubit": 52,
+   "t1_us": 60.167,
+   "t2_us": 20.943,
+   "readout_error": 0.010376
+  },
+  {
+   "qubit": 53,
+   "t1_us": 294.494,
+   "t2_us": 266.722,
+   "readout_error": 0.006104
+  },
+  {
+   "qubit": 54,
+   "t1_us": 230.544,
+   "t2_us": 278.747,
+   "readout_error": 0.003784
+  },
+  {
+   "qubit": 55,
+   "t1_us": 228.616,
+   "t2_us": 75.524,
+   "readout_error": 0.005981
+  },
+  {
+   "qubit": 56,
+   "t1_us": 123.385,
+   "t2_us": 11.217,
+   "readout_error": 0.007935
+  },
+  {
+   "qubit": 57,
+   "t1_us": 150.182,
+   "t2_us": 132.344,
+   "readout_error": 0.013184
+  },
+  {
+   "qubit": 58,
+   "t1_us": 178.29,
+   "t2_us": 29.865,
+   "readout_error": 0.058105
+  },
+  {
+   "qubit": 59,
+   "t1_us": 129.563,
+   "t2_us": 140.301,
+   "readout_error": 0.010986
+  },
+  {
+   "qubit": 60,
+   "t1_us": 107.292,
+   "t2_us": 76.511,
+   "readout_error": 0.010864
+  },
+  {
+   "qubit": 61,
+   "t1_us": 236.53,
+   "t2_us": 207.073,
+   "readout_error": 0.019897
+  },
+  {
+   "qubit": 62,
+   "t1_us": 136.473,
+   "t2_us": 45.114,
+   "readout_error": 0.060181
+  },
+  {
+   "qubit": 63,
+   "t1_us": 199.216,
+   "t2_us": 117.75,
+   "readout_error": 0.048584
+  },
+  {
+   "qubit": 64,
+   "t1_us": 241.184,
+   "t2_us": 76.853,
+   "readout_error": 0.015747
+  },
+  {
+   "qubit": 65,
+   "t1_us": 211.256,
+   "t2_us": 46.279,
+   "readout_error": 0.01001
+  },
+  {
+   "qubit": 66,
+   "t1_us": 95.658,
+   "t2_us": 26.501,
+   "readout_error": 0.008423
+  },
+  {
+   "qubit": 67,
+   "t1_us": 325.171,
+   "t2_us": 51.696,
+   "readout_error": 0.016235
+  },
+  {
+   "qubit": 68,
+   "t1_us": 61.168,
+   "t2_us": 24.253,
+   "readout_error": 0.012329
+  },
+  {
+   "qubit": 69,
+   "t1_us": 77.862,
+   "t2_us": 49.389,
+   "readout_error": 0.041992
+  },
+  {
+   "qubit": 70,
+   "t1_us": 142.606,
+   "t2_us": 22.005,
+   "readout_error": 0.017944
+  },
+  {
+   "qubit": 71,
+   "t1_us": 135.017,
+   "t2_us": 86.831,
+   "readout_error": 0.015625
+  },
+  {
+   "qubit": 72,
+   "t1_us": 130.02,
+   "t2_us": 48.56,
+   "readout_error": 0.013672
+  },
+  {
+   "qubit": 73,
+   "t1_us": 168.835,
+   "t2_us": 14.377,
+   "readout_error": 0.00769
+  },
+  {
+   "qubit": 74,
+   "t1_us": 48.19,
+   "t2_us": 14.14,
+   "readout_error": 0.021362
+  },
+  {
+   "qubit": 75,
+   "t1_us": 313.122,
+   "t2_us": 29.488,
+   "readout_error": 0.008789
+  },
+  {
+   "qubit": 76,
+   "t1_us": 66.692,
+   "t2_us": 35.403,
+   "readout_error": 0.057251
+  },
+  {
+   "qubit": 77,
+   "t1_us": 183.093,
+   "t2_us": 66.939,
+   "readout_error": 0.003784
+  },
+  {
+   "qubit": 78,
+   "t1_us": 100.559,
+   "t2_us": 82.668,
+   "readout_error": 0.009766
+  },
+  {
+   "qubit": 79,
+   "t1_us": 137.781,
+   "t2_us": 27.669,
+   "readout_error": 0.014282
+  },
+  {
+   "qubit": 80,
+   "t1_us": 76.342,
+   "t2_us": 40.487,
+   "readout_error": 0.006226
+  },
+  {
+   "qubit": 81,
+   "t1_us": 160.065,
+   "t2_us": 175.681,
+   "readout_error": 0.04248
+  },
+  {
+   "qubit": 83,
+   "t1_us": 90.743,
+   "t2_us": 98.711,
+   "readout_error": 0.138306
+  },
+  {
+   "qubit": 84,
+   "t1_us": 101.374,
+   "t2_us": 66.539,
+   "readout_error": 0.009888
+  },
+  {
+   "qubit": 85,
+   "t1_us": 156.265,
+   "t2_us": 97.92,
+   "readout_error": 0.005859
+  },
+  {
+   "qubit": 86,
+   "t1_us": 226.333,
+   "t2_us": 52.675,
+   "readout_error": 0.027222
+  },
+  {
+   "qubit": 87,
+   "t1_us": 129.235,
+   "t2_us": 112.83,
+   "readout_error": 0.005981
+  },
+  {
+   "qubit": 88,
+   "t1_us": 166.965,
+   "t2_us": 154.879,
+   "readout_error": 0.069214
+  },
+  {
+   "qubit": 89,
+   "t1_us": 304.957,
+   "t2_us": 278.445,
+   "readout_error": 0.008789
+  },
+  {
+   "qubit": 90,
+   "t1_us": 90.267,
+   "t2_us": 107.778,
+   "readout_error": 0.022095
+  },
+  {
+   "qubit": 91,
+   "t1_us": 113.79,
+   "t2_us": 167.136,
+   "readout_error": 0.008057
+  },
+  {
+   "qubit": 92,
+   "t1_us": 263.205,
+   "t2_us": 166.434,
+   "readout_error": 0.017334
+  },
+  {
+   "qubit": 93,
+   "t1_us": 210.549,
+   "t2_us": 135.689,
+   "readout_error": 0.010986
+  },
+  {
+   "qubit": 95,
+   "t1_us": 385.705,
+   "t2_us": 420.318,
+   "readout_error": 0.005127
+  },
+  {
+   "qubit": 96,
+   "t1_us": 100.496,
+   "t2_us": 24.707,
+   "readout_error": 0.015381
+  },
+  {
+   "qubit": 97,
+   "t1_us": 115.664,
+   "t2_us": 31.828,
+   "readout_error": 0.006958
+  },
+  {
+   "qubit": 98,
+   "t1_us": 325.196,
+   "t2_us": 58.742,
+   "readout_error": 0.00354
+  },
+  {
+   "qubit": 99,
+   "t1_us": 128.406,
+   "t2_us": 43.356,
+   "readout_error": 0.01355
+  },
+  {
+   "qubit": 100,
+   "t1_us": 96.577,
+   "t2_us": 43.771,
+   "readout_error": 0.011475
+  },
+  {
+   "qubit": 101,
+   "t1_us": 158.42,
+   "t2_us": 112.649,
+   "readout_error": 0.012207
+  },
+  {
+   "qubit": 102,
+   "t1_us": 37.227,
+   "t2_us": 21.154,
+   "readout_error": 0.02771
+  },
+  {
+   "qubit": 103,
+   "t1_us": 80.957,
+   "t2_us": 15.466,
+   "readout_error": 0.009033
+  },
+  {
+   "qubit": 104,
+   "t1_us": 102.519,
+   "t2_us": 38.017,
+   "readout_error": 0.008057
+  },
+  {
+   "qubit": 105,
+   "t1_us": 149.4,
+   "t2_us": 102.409,
+   "readout_error": 0.008911
+  },
+  {
+   "qubit": 106,
+   "t1_us": 170.317,
+   "t2_us": 97.352,
+   "readout_error": 0.019775
+  },
+  {
+   "qubit": 107,
+   "t1_us": 339.541,
+   "t2_us": 200.789,
+   "readout_error": 0.006226
+  },
+  {
+   "qubit": 108,
+   "t1_us": 19.911,
+   "t2_us": 17.976,
+   "readout_error": 0.010986
+  },
+  {
+   "qubit": 109,
+   "t1_us": 254.931,
+   "t2_us": 96.932,
+   "readout_error": 0.041504
+  },
+  {
+   "qubit": 110,
+   "t1_us": 307.094,
+   "t2_us": 223.958,
+   "readout_error": 0.021729
+  },
+  {
+   "qubit": 111,
+   "t1_us": 189.679,
+   "t2_us": 138.006,
+   "readout_error": 0.010864
+  },
+  {
+   "qubit": 112,
+   "t1_us": 373.779,
+   "t2_us": 205.915,
+   "readout_error": 0.009155
+  },
+  {
+   "qubit": 114,
+   "t1_us": 344.05,
+   "t2_us": 228.214,
+   "readout_error": 0.006836
+  },
+  {
+   "qubit": 115,
+   "t1_us": 147.871,
+   "t2_us": 67.103,
+   "readout_error": 0.017334
+  },
+  {
+   "qubit": 116,
+   "t1_us": 71.628,
+   "t2_us": 64.209,
+   "readout_error": 0.013916
+  },
+  {
+   "qubit": 117,
+   "t1_us": 97.314,
+   "t2_us": 9.644,
+   "readout_error": 0.008545
+  },
+  {
+   "qubit": 118,
+   "t1_us": 189.488,
+   "t2_us": 44.684,
+   "readout_error": 0.007935
+  },
+  {
+   "qubit": 119,
+   "t1_us": 190.519,
+   "t2_us": 16.951,
+   "readout_error": 0.187256
+  },
+  {
+   "qubit": 120,
+   "t1_us": 229.916,
+   "t2_us": 59.73,
+   "readout_error": 0.008911
+  },
+  {
+   "qubit": 121,
+   "t1_us": 95.093,
+   "t2_us": 109.999,
+   "readout_error": 0.05603
+  },
+  {
+   "qubit": 122,
+   "t1_us": 220.051,
+   "t2_us": 21.297,
+   "readout_error": 0.005615
+  },
+  {
+   "qubit": 123,
+   "t1_us": 166.942,
+   "t2_us": 78.085,
+   "readout_error": 0.02417
+  },
+  {
+   "qubit": 124,
+   "t1_us": 141.923,
+   "t2_us": 78.934,
+   "readout_error": 0.003052
+  },
+  {
+   "qubit": 125,
+   "t1_us": 149.151,
+   "t2_us": 50.132,
+   "readout_error": 0.013916
+  },
+  {
+   "qubit": 126,
+   "t1_us": 121.801,
+   "t2_us": 32.429,
+   "readout_error": 0.227295
+  },
+  {
+   "qubit": 127,
+   "t1_us": 183.156,
+   "t2_us": 18.553,
+   "readout_error": 0.029419
+  },
+  {
+   "qubit": 128,
+   "t1_us": 286.787,
+   "t2_us": 99.364,
+   "readout_error": 0.013672
+  },
+  {
+   "qubit": 129,
+   "t1_us": 250.177,
+   "t2_us": 223.015,
+   "readout_error": 0.007568
+  },
+  {
+   "qubit": 131,
+   "t1_us": 284.61,
+   "t2_us": 138.749,
+   "readout_error": 0.008789
+  },
+  {
+   "qubit": 132,
+   "t1_us": 136.492,
+   "t2_us": 82.687,
+   "readout_error": 0.033447
+  },
+  {
+   "qubit": 133,
+   "t1_us": 234.641,
+   "t2_us": 185.621,
+   "readout_error": 0.019653
+  },
+  {
+   "qubit": 134,
+   "t1_us": 282.173,
+   "t2_us": 81.724,
+   "readout_error": 0.007935
+  },
+  {
+   "qubit": 135,
+   "t1_us": 257.553,
+   "t2_us": 85.419,
+   "readout_error": 0.030151
+  },
+  {
+   "qubit": 136,
+   "t1_us": 144.413,
+   "t2_us": 1.404,
+   "readout_error": 0.009277
+  },
+  {
+   "qubit": 137,
+   "t1_us": 155.71,
+   "t2_us": 63.319,
+   "readout_error": 0.00415
+  },
+  {
+   "qubit": 138,
+   "t1_us": 255.901,
+   "t2_us": 142.321,
+   "readout_error": 0.013916
+  },
+  {
+   "qubit": 139,
+   "t1_us": 140.022,
+   "t2_us": 120.508,
+   "readout_error": 0.008545
+  },
+  {
+   "qubit": 140,
+   "t1_us": 196.417,
+   "t2_us": 47.77,
+   "readout_error": 0.007446
+  },
+  {
+   "qubit": 141,
+   "t1_us": 245.38,
+   "t2_us": 145.113,
+   "readout_error": 0.008789
+  },
+  {
+   "qubit": 142,
+   "t1_us": 137.525,
+   "t2_us": 106.602,
+   "readout_error": 0.018066
+  },
+  {
+   "qubit": 143,
+   "t1_us": 57.77,
+   "t2_us": 19.607,
+   "readout_error": 0.005981
+  },
+  {
+   "qubit": 144,
+   "t1_us": 108.353,
+   "t2_us": 37.679,
+   "readout_error": 0.009644
+  },
+  {
+   "qubit": 145,
+   "t1_us": 153.096,
+   "t2_us": 142.945,
+   "readout_error": 0.011108
+  },
+  {
+   "qubit": 146,
+   "t1_us": 146.633,
+   "t2_us": 49.002,
+   "readout_error": 0.004883
+  },
+  {
+   "qubit": 147,
+   "t1_us": 286.239,
+   "t2_us": 117.399,
+   "readout_error": 0.001953
+  },
+  {
+   "qubit": 148,
+   "t1_us": 235.502,
+   "t2_us": 59.786,
+   "readout_error": 0.005127
+  },
+  {
+   "qubit": 149,
+   "t1_us": 202.749,
+   "t2_us": 116.124,
+   "readout_error": 0.016724
+  },
+  {
+   "qubit": 150,
+   "t1_us": 112.739,
+   "t2_us": 97.705,
+   "readout_error": 0.015991
+  },
+  {
+   "qubit": 151,
+   "t1_us": 174.282,
+   "t2_us": 59.667,
+   "readout_error": 0.01355
+  },
+  {
+   "qubit": 152,
+   "t1_us": 79.579,
+   "t2_us": 80.8,
+   "readout_error": 0.00293
+  },
+  {
+   "qubit": 153,
+   "t1_us": 183.19,
+   "t2_us": 121.792,
+   "readout_error": 0.00293
+  },
+  {
+   "qubit": 154,
+   "t1_us": 138.038,
+   "t2_us": 29.019,
+   "readout_error": 0.005493
+  },
+  {
+   "qubit": 155,
+   "t1_us": 363.279,
+   "t2_us": 127.492,
+   "readout_error": 0.010498
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+  Kz = FidelityQuantumKernel(feature_map=ZFeatureMap(nq, reps=1)).evaluate(x_vec=Xs)
+  Kz = FidelityQuantumKernel(feature_map=ZFeatureMap(nq, reps=1)).evaluate(x_vec=Xs)
+=== scale=0.05 ===
+  off-diag mean/std: ZZ 0.5407/0.2563   Z 0.9539/0.0288
+  off-diag correlation: ZZ-vs-Z 0.7789  ZZ-vs-cosine 0.6042  Z-vs-cosine 0.7860
+  seed=  42  ZZ=1.0000  Z=0.7218  diff(ZZ-Z)=+0.2782
+  seed=   0  ZZ=0.9818  Z=0.7418  diff(ZZ-Z)=+0.2400
+  seed=   1  ZZ=0.9818  Z=0.7418  diff(ZZ-Z)=+0.2400
+  seed=   7  ZZ=0.9818  Z=0.7400  diff(ZZ-Z)=+0.2418
+  seed= 123  ZZ=0.9800  Z=0.7800  diff(ZZ-Z)=+0.2000
+  -> entangled better in 5/5 seeds, worse in 0/5, tie 0/5; mean diff +0.2400 (range +0.2000 to +0.2782); one validation sample ~ 1.9pp
+
+=== scale=0.1 ===
+  off-diag mean/std: ZZ 0.1892/0.2401   Z 0.8298/0.1001
+  off-diag correlation: ZZ-vs-Z 0.6346  ZZ-vs-cosine 0.5733  Z-vs-cosine 0.8006
+  seed=  42  ZZ=0.9818  Z=1.0000  diff(ZZ-Z)=-0.0182
+  seed=   0  ZZ=0.9636  Z=1.0000  diff(ZZ-Z)=-0.0364
+  seed=   1  ZZ=0.9818  Z=1.0000  diff(ZZ-Z)=-0.0182
+  seed=   7  ZZ=0.9636  Z=1.0000  diff(ZZ-Z)=-0.0364
+  seed= 123  ZZ=0.9818  Z=1.0000  diff(ZZ-Z)=-0.0182
+  -> entangled better in 0/5 seeds, worse in 5/5, tie 0/5; mean diff -0.0255 (range -0.0364 to -0.0182); one validation sample ~ 1.9pp
+

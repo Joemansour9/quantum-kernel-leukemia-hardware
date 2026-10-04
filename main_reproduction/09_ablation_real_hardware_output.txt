@@ -1,0 +1,27 @@
+=== Verification ===
+rows=1431 unique=1431 expected=1431 exact_match=True NaN=0 range=[0.82324,0.98535]
+mapping: 4 jobs, contiguous [0,1431), circuits sum=1431
+  davt35c92g1c7399g4i0 [default-ibm-cloud] status=DONE live_tags=['project7-ablation-zfm-default_ibm_cloud-w3-train_train-pairs0-3'] n_circuits=3 OK=True
+  davt3mc92g1c7399g5lg [personal] status=DONE live_tags=['project7-ablation-zfm-personal-w3-train_train-pairs3-633'] n_circuits=630 OK=True
+  davt5mlj371s73dng9hg [default-ibm-cloud] status=DONE live_tags=['project7-ablation-zfm-default_ibm_cloud-w3-train_train-pairs633-1283'] n_circuits=650 OK=True
+  davt81c92g1c7399gfc0 [personal] status=DONE live_tags=['project7-ablation-zfm-personal-w3-train_train-pairs1283-1431'] n_circuits=148 OK=True
+
+=== Kernel-level (off-diagonal) ===
+ZZ ideal     mean=0.5407 std=0.2563
+ZZ hardware  mean=0.5052 std=0.2385
+Z ideal      mean=0.9539 std=0.0288
+Z hardware   mean=0.9328 std=0.0293
+ZZ hw vs ideal: mean|diff|=0.0363 max=0.0941
+Z  hw vs ideal: mean|diff|=0.0211 max=0.0562
+shot-noise-only expected mean|diff| vs exact kernel (1024 shots, pair-specific): ZZ 0.0104   Z 0.0049
+
+=== 5-fold CV accuracy, scale=0.05, n=54 ===
+seed   ZZ_hw   Z_hw    diff(hw)   | ZZ_ideal Z_ideal diff(ideal)
+  42  0.9818  0.7418  +0.2400     | 1.0000   0.7218   +0.2782
+   0  0.9818  0.7782  +0.2036     | 0.9818   0.7418   +0.2400
+   1  0.9818  0.7618  +0.2200     | 0.9818   0.7418   +0.2400
+   7  0.9818  0.7782  +0.2036     | 0.9818   0.7400   +0.2418
+ 123  0.9800  0.7618  +0.2182     | 0.9800   0.7800   +0.2000
+
+hardware: entangled better in 5/5 seeds, worse in 0/5, mean diff=+0.2171
+ideal   : entangled better in 5/5 seeds, worse in 0/5, mean diff=+0.2400

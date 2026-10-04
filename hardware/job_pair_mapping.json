@@ -1,0 +1,170 @@
+{
+ "_note": "Hardware job records for the ZZ-feature-map kernel matrix (2,403 pairs; angle scale 0.05), ibm_marrakesh.",
+ "backend": "ibm_marrakesh",
+ "channel": "ibm_quantum_platform",
+ "jobs": [
+  {
+   "job_id": "dai8l8r9k43c73afmvrg",
+   "account": "personal (= default-ibm-quantum-platform, same underlying account)",
+   "creation_date": "2026-09-12T09:11:31.691984+10:00",
+   "script": "06_pair_batch_kernel.py --submit --target-seconds 247 --window 2",
+   "n_circuits": 748,
+   "pair_type": "train_train",
+   "completed_pairs_rows": [
+    0,
+    748
+   ],
+   "tag": "project7-w2-train_train-pairs0-748",
+   "quota_cost_seconds": 207,
+   "note": "Batch = first 748 entries of the full_pair_list() ordering of 06_pair_batch_kernel.py (deterministic). Results were obtained by fetching the job by its backend job ID and applying the estimator used by qiskit_machine_learning's ComputeUncompute (probability of the all-zeros bitstring from the raw counts)."
+  },
+  {
+   "job_id": "dai8s8gmhr3c73e7fg4g",
+   "account": "personal (= default-ibm-quantum-platform, same underlying account)",
+   "creation_date": "2026-09-12T09:26:23+10:00 (approx, from job submission log)",
+   "script": "06_pair_batch_kernel.py --submit --target-seconds 1 --window 2",
+   "n_circuits": 3,
+   "pair_type": "train_train",
+   "completed_pairs_rows": [
+    748,
+    751
+   ],
+   "tag": "project7-w2-train_train-pairs748-751",
+   "quota_cost_seconds": 3
+  },
+  {
+   "job_id": "dai90qgmhr3c73e7fkig",
+   "account": "personal (= default-ibm-quantum-platform, same underlying account)",
+   "creation_date": "2026-09-12T09:36:06+10:00 (approx, from job submission log)",
+   "script": "06_pair_batch_kernel.py --submit --target-seconds 90 --window 2",
+   "n_circuits": 273,
+   "pair_type": "train_train",
+   "completed_pairs_rows": [
+    751,
+    1024
+   ],
+   "tag": "project7-w2-train_train-pairs751-1024",
+   "quota_cost_seconds": 77
+  },
+  {
+   "job_id": "dai967fi3e6s738op47g",
+   "account": "personal (= default-ibm-quantum-platform, same underlying account)",
+   "creation_date": "2026-09-12T09:47:37+10:00 (approx, from job submission log)",
+   "script": "06_pair_batch_kernel.py --submit --target-seconds 40 --window 2",
+   "n_circuits": 121,
+   "pair_type": "train_train",
+   "completed_pairs_rows": [
+    1024,
+    1145
+   ],
+   "tag": "project7-w2-train_train-pairs1024-1145",
+   "quota_cost_seconds": 35
+  },
+  {
+   "job_id": "dai980fi3e6s738op640",
+   "account": "default-ibm-cloud",
+   "creation_date": "2026-09-12T09:51:27+10:00 (approx, from job submission log)",
+   "script": "06_pair_batch_kernel.py --submit --target-seconds 1 --window 2 --account default-ibm-cloud",
+   "n_circuits": 3,
+   "pair_type": "train_train",
+   "completed_pairs_rows": [
+    1145,
+    1148
+   ],
+   "tag": "project7-default_ibm_cloud-w2-train_train-pairs1145-1148",
+   "quota_cost_seconds": 3
+  },
+  {
+   "job_id": "dai9bgr9k43c73afnm30",
+   "account": "default-ibm-cloud",
+   "creation_date": "2026-09-12T09:58:54+10:00 (approx, from job submission log)",
+   "script": "06_pair_batch_kernel.py --submit --target-seconds 239 --window 2 --account default-ibm-cloud",
+   "n_circuits": 724,
+   "pair_type": "mixed (crosses train_train/train_test boundary within this batch: finishes train_train at pair 1431, starts train_test for the remainder)",
+   "completed_pairs_rows": [
+    1148,
+    1872
+   ],
+   "tag": "project7-default_ibm_cloud-w2-mixed-pairs1148-1872",
+   "quota_cost_seconds": 200
+  },
+  {
+   "job_id": "dai9gq1hvn6c73csuih0",
+   "account": "default-ibm-cloud",
+   "creation_date": "2026-09-12T10:10:12+10:00 (approx, from job submission log)",
+   "script": "06_pair_batch_kernel.py --submit --target-seconds 89 --window 2 --account default-ibm-cloud",
+   "n_circuits": 270,
+   "pair_type": "train_test",
+   "completed_pairs_rows": [
+    1872,
+    2142
+   ],
+   "tag": "project7-default_ibm_cloud-w2-train_test-pairs1872-2142",
+   "quota_cost_seconds": 76
+  },
+  {
+   "job_id": "dai9j5j9k43c73afnurg",
+   "account": "default-ibm-cloud",
+   "creation_date": "2026-09-12T10:15:16+10:00 (approx, from job submission log)",
+   "script": "06_pair_batch_kernel.py --submit --target-seconds 32 --window 2 --account default-ibm-cloud",
+   "n_circuits": 97,
+   "pair_type": "train_test",
+   "completed_pairs_rows": [
+    2142,
+    2239
+   ],
+   "tag": "project7-default_ibm_cloud-w2-train_test-pairs2142-2239",
+   "quota_cost_seconds": 29
+  },
+  {
+   "job_id": "daia6lb9k43c73afojf0",
+   "account": "personal (= default-ibm-quantum-platform, same underlying account)",
+   "creation_date": "2026-09-12T10:56:50+10:00 (approx, from job submission log)",
+   "script": "06_pair_batch_kernel.py --submit --target-seconds 2 --window 2",
+   "n_circuits": 6,
+   "pair_type": "train_test",
+   "completed_pairs_rows": [
+    2239,
+    2245
+   ],
+   "tag": "project7-default-w2-train_test-pairs2239-2245",
+   "quota_cost_seconds": 4,
+   "note": "Tag format project7-default-w2-...: the account segment reads 'default' when no --account is passed."
+  },
+  {
+   "job_id": "daiabmphvn6c73csvg5g",
+   "account": "personal (= default-ibm-quantum-platform, same underlying account)",
+   "creation_date": "2026-09-12T11:07:37+10:00 (approx, from job submission log)",
+   "script": "06_pair_batch_kernel.py --submit --target-seconds 1 --window 2",
+   "n_circuits": 3,
+   "pair_type": "train_test",
+   "completed_pairs_rows": [
+    2245,
+    2248
+   ],
+   "tag": "project7-default-w2-train_test-pairs2245-2248",
+   "quota_cost_seconds": 3
+  },
+  {
+   "job_id": "dav7lf492g1c7398flf0",
+   "account": "default-ibm-cloud",
+   "creation_date": "2026-10-02T01:22:33+10:00 (approx, from job submission log)",
+   "script": "06_pair_batch_kernel.py --submit --target-seconds 60 --window 2 --account default-ibm-cloud",
+   "n_circuits": 155,
+   "pair_type": "train_test",
+   "completed_pairs_rows": [
+    2248,
+    2403
+   ],
+   "tag": "project7-default_ibm_cloud-w2-train_test-pairs2248-2403",
+   "quota_cost_seconds": 45,
+   "note": "Completes the matrix. Check: 2,403/2,403 unique rows, exact match against the combinatorial train-train (54 choose 2 = 1,431) and train-test (54 x 18 = 972) pair sets, no NaN, all fidelities in [0, 1]."
+  }
+ ],
+ "totals": {
+  "hardware_jobs_window2": 11,
+  "circuits_in_completed_pairs_txt": 2403,
+  "circuits_total_submitted_window2": 2403,
+  "matrix_status": "complete: 2403/2403 pairs collected (checked by verify_pair_records.py)"
+ }
+}

@@ -1,0 +1,7 @@
+Top 40 genes by |t-stat| (train-only) -> PCA to 4 components (train-fit)
+Explained variance ratio: [0.52697738 0.07962499 0.05321427 0.04212895]
+Cumulative: 0.702
+Test-set angle values outside [-pi,pi] (train-derived range): 2 / 72
+
+Train: (54, 4), Test: (18, 4)
+Train label balance: [35 19], Test: [12  6]

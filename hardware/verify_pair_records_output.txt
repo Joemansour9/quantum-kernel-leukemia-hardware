@@ -1,0 +1,2 @@
+ZZFeatureMap main matrix: rows=2403 expected=2403 unique=2403 exact_match=True NaN=0 range=[0.00098,0.93555] | mapping jobs=11 contiguous_and_complete=True circuits_sum=2403
+ZFeatureMap ablation   : rows=1431 expected=1431 unique=1431 exact_match=True NaN=0 range=[0.82324,0.98535] | mapping jobs=4 contiguous_and_complete=True circuits_sum=1431

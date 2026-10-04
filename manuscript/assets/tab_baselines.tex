@@ -1,0 +1,12 @@
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & 4 PCA features & top-40 genes & all 7{,}129 genes \\
+\midrule
+RBF SVM, defaults & 0.944 & 0.944 & 0.722 \\
+RBF SVM, tuned $(C,\gamma)$ & 0.944 & 0.944 & 0.778 \\
+Linear SVM, tuned $C$ & 0.944 & 0.944 & 0.778 \\
+Logistic regression, tuned $C$ & 0.944 & 0.944 & 0.889 \\
+$k$-NN, tuned $k$ & 0.944 & 0.944 & 0.778 \\
+Random forest (500 trees) & 0.944 & 0.944 & 0.944 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,7 @@
+[1] rerun of current 02_feature_select.py: stdout identical to saved output = True; X_train/X_test/y_train/y_test/top_genes bit-identical to saved files = True
+[2] TEST patients' expression replaced by random values (raw text edit): training features/labels/gene list bit-identical = True; X_test changed = True
+[3] positive control (one TRAINING patient perturbed): training features changed = True
+[4] TEST labels flipped after the split: all features and the gene list identical = True
+[4b] replica pipeline reproduces the saved X_train/X_test = True
+
+LEAKAGE CHECK: PASSED

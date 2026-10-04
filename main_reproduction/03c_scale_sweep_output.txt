@@ -1,0 +1,26 @@
+<PROJECT_DIR>\03c_scale_sweep.py:31: DeprecationWarning: The class ``qiskit.circuit.library.data_preparation._zz_feature_map.ZZFeatureMap`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. Use the zz_feature_map function as a replacement. Note that this will no longer return a BlueprintCircuit, but just a plain QuantumCircuit.
+  fmap = ZZFeatureMap(feature_dimension=n_qubits, reps=1, entanglement="linear")
+<PROJECT_DIR>\03c_scale_sweep.py:31: DeprecationWarning: The class ``qiskit.circuit.library.data_preparation._zz_feature_map.ZZFeatureMap`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. Use the zz_feature_map function as a replacement. Note that this will no longer return a BlueprintCircuit, but just a plain QuantumCircuit.
+  fmap = ZZFeatureMap(feature_dimension=n_qubits, reps=1, entanglement="linear")
+<PROJECT_DIR>\03c_scale_sweep.py:31: DeprecationWarning: The class ``qiskit.circuit.library.data_preparation._zz_feature_map.ZZFeatureMap`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. Use the zz_feature_map function as a replacement. Note that this will no longer return a BlueprintCircuit, but just a plain QuantumCircuit.
+  fmap = ZZFeatureMap(feature_dimension=n_qubits, reps=1, entanglement="linear")
+<PROJECT_DIR>\03c_scale_sweep.py:31: DeprecationWarning: The class ``qiskit.circuit.library.data_preparation._zz_feature_map.ZZFeatureMap`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. Use the zz_feature_map function as a replacement. Note that this will no longer return a BlueprintCircuit, but just a plain QuantumCircuit.
+  fmap = ZZFeatureMap(feature_dimension=n_qubits, reps=1, entanglement="linear")
+<PROJECT_DIR>\03c_scale_sweep.py:31: DeprecationWarning: The class ``qiskit.circuit.library.data_preparation._zz_feature_map.ZZFeatureMap`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. Use the zz_feature_map function as a replacement. Note that this will no longer return a BlueprintCircuit, but just a plain QuantumCircuit.
+  fmap = ZZFeatureMap(feature_dimension=n_qubits, reps=1, entanglement="linear")
+<PROJECT_DIR>\03c_scale_sweep.py:31: DeprecationWarning: The class ``qiskit.circuit.library.data_preparation._zz_feature_map.ZZFeatureMap`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. Use the zz_feature_map function as a replacement. Note that this will no longer return a BlueprintCircuit, but just a plain QuantumCircuit.
+  fmap = ZZFeatureMap(feature_dimension=n_qubits, reps=1, entanglement="linear")
+<PROJECT_DIR>\03c_scale_sweep.py:31: DeprecationWarning: The class ``qiskit.circuit.library.data_preparation._zz_feature_map.ZZFeatureMap`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. Use the zz_feature_map function as a replacement. Note that this will no longer return a BlueprintCircuit, but just a plain QuantumCircuit.
+  fmap = ZZFeatureMap(feature_dimension=n_qubits, reps=1, entanglement="linear")
+<PROJECT_DIR>\03c_scale_sweep.py:31: DeprecationWarning: The class ``qiskit.circuit.library.data_preparation._zz_feature_map.ZZFeatureMap`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. Use the zz_feature_map function as a replacement. Note that this will no longer return a BlueprintCircuit, but just a plain QuantumCircuit.
+  fmap = ZZFeatureMap(feature_dimension=n_qubits, reps=1, entanglement="linear")
+scale=0.05  offdiag(mean=0.541 std=0.256)  cv_acc=1.000  test_acc=0.944 test_f1=0.909
+scale=0.10  offdiag(mean=0.189 std=0.240)  cv_acc=0.982  test_acc=0.944 test_f1=0.909
+scale=0.15  offdiag(mean=0.100 std=0.161)  cv_acc=0.964  test_acc=0.944 test_f1=0.909
+scale=0.20  offdiag(mean=0.077 std=0.116)  cv_acc=0.871  test_acc=0.889 test_f1=0.800
+scale=0.25  offdiag(mean=0.066 std=0.091)  cv_acc=0.853  test_acc=0.889 test_f1=0.800
+scale=0.30  offdiag(mean=0.063 std=0.083)  cv_acc=0.796  test_acc=0.722 test_f1=0.545
+scale=0.35  offdiag(mean=0.062 std=0.083)  cv_acc=0.631  test_acc=0.722 test_f1=0.444
+scale=0.40  offdiag(mean=0.058 std=0.075)  cv_acc=0.651  test_acc=0.722 test_f1=0.286
+
+Best scale by CV accuracy: 0.05 (cv_acc=1.000, test_acc=0.944, test_f1=0.909)

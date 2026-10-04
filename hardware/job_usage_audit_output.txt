@@ -1,0 +1,21 @@
+=== main matrix ===
+dai8l8r9k43c73afmvrg personal           DONE             backend=ibm_marrakesh created=2026-09-12 09:11 pubs= 748 (mapping  748) default_shots=1024 stored_counts=1024 usage_s=207 tags=['project7-w2-train_train-pairs0-748']
+dai8s8gmhr3c73e7fg4g personal           DONE             backend=ibm_marrakesh created=2026-09-12 09:26 pubs=   3 (mapping    3) default_shots=1024 stored_counts=1024 usage_s=3 tags=['project7-w2-train_train-pairs748-751']
+dai90qgmhr3c73e7fkig personal           DONE             backend=ibm_marrakesh created=2026-09-12 09:36 pubs= 273 (mapping  273) default_shots=1024 stored_counts=1024 usage_s=77 tags=['project7-w2-train_train-pairs751-1024']
+dai967fi3e6s738op47g personal           DONE             backend=ibm_marrakesh created=2026-09-12 09:47 pubs= 121 (mapping  121) default_shots=1024 stored_counts=1024 usage_s=35 tags=['project7-w2-train_train-pairs1024-1145']
+dai980fi3e6s738op640 default-ibm-cloud  DONE             backend=ibm_marrakesh created=2026-09-12 09:51 pubs=   3 (mapping    3) default_shots=1024 stored_counts=1024 usage_s=3 tags=['project7-default_ibm_cloud-w2-train_train-pairs1145-1148']
+dai9bgr9k43c73afnm30 default-ibm-cloud  DONE             backend=ibm_marrakesh created=2026-09-12 09:59 pubs= 724 (mapping  724) default_shots=1024 stored_counts=1024 usage_s=200 tags=['project7-default_ibm_cloud-w2-mixed-pairs1148-1872']
+dai9gq1hvn6c73csuih0 default-ibm-cloud  DONE             backend=ibm_marrakesh created=2026-09-12 10:10 pubs= 270 (mapping  270) default_shots=1024 stored_counts=1024 usage_s=76 tags=['project7-default_ibm_cloud-w2-train_test-pairs1872-2142']
+dai9j5j9k43c73afnurg default-ibm-cloud  DONE             backend=ibm_marrakesh created=2026-09-12 10:15 pubs=  97 (mapping   97) default_shots=1024 stored_counts=1024 usage_s=29 tags=['project7-default_ibm_cloud-w2-train_test-pairs2142-2239']
+daia6lb9k43c73afojf0 personal           DONE             backend=ibm_marrakesh created=2026-09-12 10:56 pubs=   6 (mapping    6) default_shots=1024 stored_counts=1024 usage_s=4 tags=['project7-default-w2-train_test-pairs2239-2245']
+daiabmphvn6c73csvg5g personal           DONE             backend=ibm_marrakesh created=2026-09-12 11:07 pubs=   3 (mapping    3) default_shots=1024 stored_counts=1024 usage_s=3 tags=['project7-default-w2-train_test-pairs2245-2248']
+dav7lf492g1c7398flf0 default-ibm-cloud  DONE             backend=ibm_marrakesh created=2026-10-02 01:22 pubs= 155 (mapping  155) default_shots=1024 stored_counts=1024 usage_s=45 tags=['project7-default_ibm_cloud-w2-train_test-pairs2248-2403']
+TOTAL main matrix: jobs=11 pubs=2403 usage_s=682
+
+=== ZFeatureMap ablation ===
+davt35c92g1c7399g4i0 default-ibm-cloud  DONE             backend=ibm_marrakesh created=2026-10-03 01:45 pubs=   3 (mapping    3) default_shots=1024 stored_counts=1024 usage_s=3 tags=['project7-ablation-zfm-default_ibm_cloud-w3-train_train-pairs0-3']
+davt3mc92g1c7399g5lg personal           DONE             backend=ibm_marrakesh created=2026-10-03 01:46 pubs= 630 (mapping  630) default_shots=1024 stored_counts=1024 usage_s=174 tags=['project7-ablation-zfm-personal-w3-train_train-pairs3-633']
+davt5mlj371s73dng9hg default-ibm-cloud  DONE             backend=ibm_marrakesh created=2026-10-03 01:50 pubs= 650 (mapping  650) default_shots=1024 stored_counts=1024 usage_s=179 tags=['project7-ablation-zfm-default_ibm_cloud-w3-train_train-pairs633-1283']
+davt81c92g1c7399gfc0 personal           DONE             backend=ibm_marrakesh created=2026-10-03 01:55 pubs= 148 (mapping  148) default_shots=1024 stored_counts=1024 usage_s=42 tags=['project7-ablation-zfm-personal-w3-train_train-pairs1283-1431']
+TOTAL ZFeatureMap ablation: jobs=4 pubs=1431 usage_s=398
+

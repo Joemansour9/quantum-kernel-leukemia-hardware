@@ -1,0 +1,16 @@
+Assembled K_train (54, 54), K_test (18, 54)
+K_train off-diag: mean=0.5052 std=0.2385
+
+=== Real hardware (full 54-train/18-test matrix, ibm_marrakesh) ===
+Accuracy: 0.944, F1: 0.909
+              precision    recall  f1-score   support
+
+         ALL       0.92      1.00      0.96        12
+         AML       1.00      0.83      0.91         6
+
+    accuracy                           0.94        18
+   macro avg       0.96      0.92      0.93        18
+weighted avg       0.95      0.94      0.94        18
+
+
+Three-way comparison (exact / noisy simulation / hardware): see 10_three_way_comparison.py

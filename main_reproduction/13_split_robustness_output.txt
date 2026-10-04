@@ -1,0 +1,36 @@
+[seed   0] nested scale=0.1 q_nested_acc=1.000 q_fixed_acc=1.000 rbf_default=1.000
+[seed  10] nested scale=0.1 q_nested_acc=0.889 q_fixed_acc=0.944 rbf_default=0.944
+[seed  20] nested scale=0.15 q_nested_acc=0.944 q_fixed_acc=1.000 rbf_default=0.889
+[seed  30] nested scale=0.05 q_nested_acc=1.000 q_fixed_acc=1.000 rbf_default=1.000
+[seed  40] nested scale=0.05 q_nested_acc=1.000 q_fixed_acc=1.000 rbf_default=1.000
+[seed  50] nested scale=0.1 q_nested_acc=0.833 q_fixed_acc=0.889 rbf_default=0.944
+[seed  60] nested scale=0.15 q_nested_acc=0.944 q_fixed_acc=0.889 rbf_default=1.000
+[seed  70] nested scale=0.15 q_nested_acc=0.944 q_fixed_acc=0.944 rbf_default=1.000
+[seed  80] nested scale=0.05 q_nested_acc=0.889 q_fixed_acc=0.889 rbf_default=0.944
+[seed  90] nested scale=0.1 q_nested_acc=1.000 q_fixed_acc=0.944 rbf_default=1.000
+[seed  99] nested scale=0.1 q_nested_acc=1.000 q_fixed_acc=1.000 rbf_default=1.000
+
+=== Test accuracy / F1 across 100 stratified 54/18 splits (seeds 0..99) ===
+model                                            acc mean     sd  median   2.5%  97.5%    min  F1 mean
+Quantum kernel, nested scale choice                 0.931  0.056   0.944  0.833  1.000  0.833    0.889
+Quantum kernel, fixed scale 0.05 (see header)       0.934  0.057   0.944  0.833  1.000  0.778    0.898
+RBF SVM defaults, 4 features                        0.963  0.039   0.944  0.889  1.000  0.889    0.943
+RBF SVM tuned, 4 features                           0.963  0.038   0.944  0.889  1.000  0.889    0.943
+Logistic regression tuned, top-40 genes             0.962  0.037   0.944  0.889  1.000  0.889    0.940
+Random forest, top-40 genes                         0.966  0.040   1.000  0.889  1.000  0.833    0.945
+
+=== Paired difference in test accuracy per split (quantum minus classical) ===
+Quantum kernel, nested scale choice  - RBF SVM defaults, 4 features             mean -0.0328  quantum better/equal/worse in 5/47/48 splits
+Quantum kernel, nested scale choice  - RBF SVM tuned, 4 features                mean -0.0322  quantum better/equal/worse in 6/46/48 splits
+Quantum kernel, nested scale choice  - Logistic regression tuned, top-40 genes  mean -0.0311  quantum better/equal/worse in 6/48/46 splits
+Quantum kernel, nested scale choice  - Random forest, top-40 genes              mean -0.0350  quantum better/equal/worse in 6/44/50 splits
+Quantum kernel, fixed scale 0.05 (se - RBF SVM defaults, 4 features             mean -0.0294  quantum better/equal/worse in 6/47/47 splits
+Quantum kernel, fixed scale 0.05 (se - RBF SVM tuned, 4 features                mean -0.0289  quantum better/equal/worse in 6/48/46 splits
+Quantum kernel, fixed scale 0.05 (se - Logistic regression tuned, top-40 genes  mean -0.0278  quantum better/equal/worse in 8/48/44 splits
+Quantum kernel, fixed scale 0.05 (se - Random forest, top-40 genes              mean -0.0317  quantum better/equal/worse in 7/47/46 splits
+
+Nested scale choice counts: {0.05: 62, 0.1: 25, 0.15: 11, 0.2: 2, 0.25: 0, 0.3: 0, 0.35: 0, 0.4: 0}
+
+Seed 42 (the split used for hardware): nested scale=0.05, q_nested_acc=0.944, q_fixed_acc=0.944, rbf_default=0.944
+Seed-42 fixed-scale accuracy percentile among all splits: 34% strictly lower, 37% equal
+finished

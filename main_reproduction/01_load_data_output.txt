@@ -1,0 +1,5 @@
+Loaded 72 patients x 7129 genes
+cancer
+ALL    47
+AML    25
+Name: count, dtype: int64
