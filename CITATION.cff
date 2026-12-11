@@ -10,4 +10,5 @@ authors:
     given-names: Bharanidharan
     affiliation: "Charles Darwin University"
 repository-code: "https://github.com/Joemansour9/quantum-kernel-leukemia-hardware"
+license: MIT
 # doi: ""                                                 # add after Zenodo deposit

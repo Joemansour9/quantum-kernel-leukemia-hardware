@@ -159,4 +159,4 @@ See `CITATION.cff`. The repository release prepared for manuscript submission is
 
 ## License
 
-Code: MIT License (see `LICENSE`). Derived results, figures and tables in this repository: CC BY 4.0. The Golub et al. data are not part of this repository and remain subject to the terms of their source.
+MIT License (see `LICENSE`), for everything in this repository. The Golub et al. data are not part of this repository and remain subject to the terms of their source.
