@@ -1,10 +1,9 @@
 """
-Step 3b - Diagnose and fix quantum kernel concentration.
+Step 3b - Quantum kernel concentration.
 
-Sweeps feature map depth, entanglement pattern, and input scaling to find a
-configuration where the kernel matrix actually carries usable similarity
-information (non-degenerate off-diagonal spread) before burning real hardware
-time on it.
+Sweeps feature map depth, entanglement pattern and input scaling and reports the
+off-diagonal spread of the kernel matrix; a non-degenerate spread is needed for
+the kernel to carry similarity information.
 """
 import os
 import numpy as np

@@ -2,7 +2,7 @@
   ZZ = ZZFeatureMap(4, reps=1, entanglement="linear"); Z = ZFeatureMap(4, reps=1)
 <PROJECT_DIR>\main_reproduction\17_independent_verification.py:71: DeprecationWarning: The class ``qiskit.circuit.library.data_preparation._z_feature_map.ZFeatureMap`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. Use the z_feature_map function as a replacement. Note that this will no longer return a BlueprintCircuit, but just a plain QuantumCircuit.
   ZZ = ZZFeatureMap(4, reps=1, entanglement="linear"); Z = ZFeatureMap(4, reps=1)
-independent recomputation: 151 checks, 0 mismatches
+independent recomputation: 181 checks, 0 mismatches
 OK       Npatients              recomputed=72 manuscript=72
 OK       Ngenes                 recomputed=7129 manuscript=7129
 OK       NALL                   recomputed=47 manuscript=47
@@ -154,3 +154,33 @@ OK       BiasZZbigLo            recomputed=-0.038 manuscript=-0.038
 OK       BiasZZbigHi            recomputed=-0.034 manuscript=-0.034
 OK       QoneReadMax            recomputed=0.1753 manuscript=0.1753
 OK       QoneReadMin            recomputed=0.0034 manuscript=0.0034
+OK       PilNpairs              recomputed=200 manuscript=200
+OK       PilReadNrep            recomputed=3 manuscript=3
+OK       PilReadRawMAD          recomputed=0.0344 manuscript=0.0344
+OK       PilReadCorrMAD         recomputed=0.0283 manuscript=0.0283
+OK       PilReadRedPct          recomputed=18 manuscript=18
+OK       PilResidCommon         recomputed=-0.0081 manuscript=-0.0081
+OK       PilBaseMAD             recomputed=0.0416 manuscript=0.0416
+OK       PilDDdOne              recomputed=0.0043 manuscript=0.0043
+OK       PilDDdTwo              recomputed=0.0060 manuscript=0.0060
+OK       PilTwdOne              recomputed=0.0108 manuscript=0.0108
+OK       PilTwdTwo              recomputed=0.0018 manuscript=0.0018
+OK       PilBothdOne            recomputed=0.0090 manuscript=0.0090
+OK       PilBothdTwo            recomputed=0.0020 manuscript=0.0020
+OK       PilScatTw              recomputed=0.0186 manuscript=0.0186
+OK       PilScatBoth            recomputed=0.0185 manuscript=0.0185
+OK       PilScatRef             recomputed=0.0142 manuscript=0.0142
+OK       PilSessBRedPct         recomputed=13 manuscript=13
+OK       PilCtrlOn              recomputed=0.71 manuscript=0.71
+OK       PilCtrlOff             recomputed=0.35 manuscript=0.35
+OK       SessMain               recomputed=-0.0319 manuscript=-0.0319
+OK       SessRead               recomputed=-0.0327 manuscript=-0.0327
+OK       SessBase               recomputed=-0.0402 manuscript=-0.0402
+OK       SessRange              recomputed=0.0083 manuscript=0.0083
+OK       PilJobsRead            recomputed=3 manuscript=3
+OK       PilJobsDD              recomputed=16 manuscript=16
+OK       PilDateRead            recomputed=2026-10-04 manuscript=2026-10-04
+OK       PilDateDD              recomputed=2026-10-05 manuscript=2026-10-05
+OK       PilUsage               recomputed=830 manuscript=830
+OK       PilCalTs               recomputed=2026-10-04 23:19:31 manuscript=2026-10-04 23:19:31
+OK       PilCtrlTau             recomputed=50 manuscript=50

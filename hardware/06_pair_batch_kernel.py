@@ -2,16 +2,15 @@
 Step 6 - Resumable, pair-indexed hardware kernel computation.
 
 Computes the full 54-train x 18-test kernel (1,431 train-train pairs +
-972 train-test pairs = 2,403 total) in batches, sized to fit whatever
-quota remains right now, logging each completed (i, j) pair to
-completed_pairs.txt so a later invocation (e.g. in the next quota window) can
-resume where the previous one stopped without recomputing anything.
+972 train-test pairs = 2,403 total) in batches sized by a target QPU time
+(--target-seconds), logging each completed (i, j) pair to completed_pairs.txt so
+a later invocation can resume where the previous one stopped without
+recomputing anything.
 
-If kernel matrices from a small earlier pilot run (K_train_hardware_pilot.npy,
-K_test_hardware_pilot.npy) are present and completed_pairs.txt is empty, the
-corresponding pairs are seeded from them; otherwise the run starts empty. Those
-files are not part of this deposit: all 2,403 pairs in completed_pairs.txt come
-from the jobs listed in job_pair_mapping.json.
+The script can also seed completed_pairs.txt from two optional kernel-matrix files
+(K_train_hardware_pilot.npy, K_test_hardware_pilot.npy) when completed_pairs.txt is
+empty. These files are not part of this deposit and are not used: all 2,403 pairs in
+completed_pairs.txt come from the jobs listed in job_pair_mapping.json.
 
 Calibration: pairs computed in different invocations may be computed under
 different backend calibration snapshots, so the assembled matrix is not a

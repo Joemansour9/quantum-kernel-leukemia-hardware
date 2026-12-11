@@ -2,7 +2,7 @@
 Re-fetch every hardware job recorded in job_pair_mapping.json (main matrix) and
 job_mapping_zfeaturemap_ablation.json (ablation) from the IBM service and
 print the service's own record: status, backend, tags, creation date, circuit
-count (PUBs), shots, and per-job usage seconds. Free (no quota); read-only.
+count (PUBs), shots, and per-job usage seconds. Uses no QPU time; read-only.
 """
 import json, os
 from qiskit_ibm_runtime import QiskitRuntimeService

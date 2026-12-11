@@ -1,0 +1,28 @@
+{
+ "job_label": "live_am",
+ "outcome_index": "integer value of the returned bitstring (qubit 0 = least significant bit)",
+ "pubs": [
+  {
+   "pub": 0,
+   "shots": 8192,
+   "counts": [
+    8063,
+    1,
+    7,
+    0,
+    51,
+    0,
+    0,
+    0,
+    67,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

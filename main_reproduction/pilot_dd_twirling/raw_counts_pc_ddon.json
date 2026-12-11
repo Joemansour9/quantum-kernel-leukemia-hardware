@@ -1,0 +1,30 @@
+{
+ "job_label": "pc_ddon",
+ "outcome_index": "integer value of the returned bitstring (qubit 0 = least significant bit)",
+ "pubs": [
+  {
+   "pub": 0,
+   "shots": 4096,
+   "counts": [
+    440,
+    3656
+   ]
+  },
+  {
+   "pub": 1,
+   "shots": 4096,
+   "counts": [
+    1207,
+    2889
+   ]
+  },
+  {
+   "pub": 2,
+   "shots": 4096,
+   "counts": [
+    2131,
+    1965
+   ]
+  }
+ ]
+}

@@ -1,11 +1,13 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite it as below. Update with the paper reference and archive DOI once available."
-title: "Hardware characterization of a four-qubit ZZ-feature-map quantum kernel for leukemia gene-expression classification: code, data and job records"
+message: "If you use this code or data, please cite it as below."
+title: "Hardware characterization of a four-qubit quantum kernel for leukemia gene-expression classification: code, data and job records"
 type: software
 authors:
   - family-names: Mansour
     given-names: Joe
-    email: joe.mansour@students.cdu.edu.au
     affiliation: "Charles Darwin University"
-# repository-code: "https://github.com/<OWNER>/<REPO>"   # add after creating the repository
+  - family-names: Shanmugam
+    given-names: Bharanidharan
+    affiliation: "Charles Darwin University"
+repository-code: "https://github.com/Joemansour9/quantum-kernel-leukemia-hardware"
 # doi: ""                                                 # add after Zenodo deposit

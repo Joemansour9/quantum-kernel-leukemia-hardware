@@ -1,0 +1,30 @@
+{
+ "job_label": "pc_ddoff",
+ "outcome_index": "integer value of the returned bitstring (qubit 0 = least significant bit)",
+ "pubs": [
+  {
+   "pub": 0,
+   "shots": 4096,
+   "counts": [
+    895,
+    3201
+   ]
+  },
+  {
+   "pub": 1,
+   "shots": 4096,
+   "counts": [
+    2652,
+    1444
+   ]
+  },
+  {
+   "pub": 2,
+   "shots": 4096,
+   "counts": [
+    2921,
+    1175
+   ]
+  }
+ ]
+}

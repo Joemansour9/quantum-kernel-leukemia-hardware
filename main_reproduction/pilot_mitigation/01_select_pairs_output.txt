@@ -1,0 +1,5 @@
+candidates: 1431 off-diagonal training pairs; seed 20261004; 8 equal-width bins x 25 pairs
+bin edges: [0.0035, 0.127, 0.2506, 0.3742, 0.4977, 0.6213, 0.7449, 0.8684, 0.992]
+candidates per bin: [93, 143, 179, 188, 237, 213, 217, 161]
+selected: 200 pairs; exact kernel value min 0.0158, mean 0.4977, max 0.9726
+selected per bin: [25, 25, 25, 25, 25, 25, 25, 25]

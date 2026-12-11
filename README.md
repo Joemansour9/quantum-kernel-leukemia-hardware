@@ -1,4 +1,4 @@
-# Hardware characterization of a four-qubit ZZ-feature-map quantum kernel for leukemia gene-expression classification
+# Hardware characterization of a four-qubit quantum kernel for leukemia gene-expression classification
 
 Code, saved outputs, IBM Quantum job records and calibration snapshots for a complete hardware measurement of a 4-qubit `ZZFeatureMap` kernel
 (2,403 kernel entries) and a hardware product-state ablation (1,431 kernel entries), on the Golub et al. AML/ALL leukemia gene-expression data.
@@ -6,9 +6,9 @@ The same kernel is also evaluated with exact simulation and noisy simulation, an
 
 ## Associated manuscript
 
-Joe Mansour.
+Joe Mansour and Bharanidharan Shanmugam.
 
-"Hardware characterization of a four-qubit ZZ-feature-map quantum kernel for leukemia gene-expression classification: noise, entanglement and classical parity."
+"Hardware characterization of a four-qubit quantum kernel for leukemia gene-expression classification."
 
 This repository contains the code, saved outputs, hardware records and manuscript assets for the manuscript above.
 
@@ -23,8 +23,8 @@ Repository release:
    range (`02_feature_select.py`, `pipeline_utils.py`). `18_leakage_check.py` tests that no test-patient data or label influences a fitted step.
 3. **Kernel.** Fidelity quantum kernel k(x, x') = |<phi(x')|phi(x)>|^2 for `ZZFeatureMap(4, reps=1, entanglement="linear")` with angles multiplied
    by a scale s. s is chosen from {0.05, ..., 0.40} by 5-fold stratified cross-validation on the training set (`03c_scale_sweep.py`; s = 0.05).
-   On hardware and in noisy simulation k is estimated as the all-zeros frequency of U^dagger(x')U(x) with 1024 shots per circuit. No error mitigation
-   is used. The classifier is `SVC(kernel="precomputed", C=1)`.
+   On hardware and in noisy simulation k is estimated as the all-zeros frequency of U^dagger(x')U(x) with 1024 shots per circuit. In the main results no error mitigation
+   is used; in two supplementary pilots on 200 training pairs (readout-error correction; dynamical decoupling and gate twirling) most of the deviation was not recovered. The classifier is `SVC(kernel="precomputed", C=1)`.
 4. **Noisy simulation.** Aer noise model built from the `ibm_marrakesh` calibration data (`04_noisy_sim.py`; model saved in `hardware/calibration/`).
 5. **Hardware.** Complete ZZ-kernel measurement on `ibm_marrakesh`, in 11 jobs (`hardware/06_pair_batch_kernel.py`):
    - 1,431 train-train entries
@@ -47,11 +47,12 @@ Repository release:
 - **100 repeated splits (simulation only):** mean test accuracy 0.931 for the quantum kernel with per-split scale selection and 0.963 for an RBF SVM
   on the same four features; the paired difference is about -0.03 (`13_split_robustness_output.txt`).
 - **Hardware kernel deviation:** mean absolute deviation from the exact kernel 0.0363 per entry, against 0.0104 expected from 1024-shot sampling
-  alone (`10_three_way_comparison_output.txt`); deviation is stable across the calibration regimes spanned (`14_batch_bias_audit_output.txt`).
+  alone (`10_three_way_comparison_output.txt`); the deviation is present under each of the recorded calibrations (`14_batch_bias_audit_output.txt`). In the supplementary pilots the mean signed deviation on the 200 common pairs varied between sessions (`main_reproduction/pilot_mitigation/pilot_results.json`, `main_reproduction/pilot_dd_twirling/pilot_ddtw_results.json`).
 - **Entanglement ablation:** at equal angle scale (0.05) the ZZ kernel outperforms a product-state kernel on hardware and in simulation; a product-state
   kernel with a tuned scale matches or exceeds the ZZ kernel (`09`, `11`, `16`).
+- **Supplementary pilots** (readout-error correction; dynamical decoupling and gate twirling; 200 training pairs each; pre-registered designs, raw counts and results): `main_reproduction/pilot_mitigation/` and `main_reproduction/pilot_dd_twirling/`.
 
-Limitations: no error mitigation; hardware kernels cover one train/test split; calibration changed several times during the runs; the hardware
+Limitations: no error mitigation in the main results; hardware kernels cover one train/test split; calibration changed several times during the runs; the hardware
 ablation was run at scale 0.05 only; the repeated-split analysis is simulation only.
 
 ## Repository philosophy
@@ -80,6 +81,8 @@ are derived automatically by `main_reproduction/15_paper_assets.py`.
 | Path | Contents |
 |---|---|
 | `main_reproduction/` | Analysis pipeline `01`-`18`, the saved stdout of every script (`<script>_output.txt`), derived features and kernel matrices (`K_*.npy`), `ENVIRONMENT.txt`. The three input data files are not included (see Data). |
+| `main_reproduction/pilot_mitigation/` | Supplementary pilot 1 (readout-error correction): pre-registered design (`PREREGISTRATION.md`), the list of 200 training pairs (`pilot_pairs.csv`), scripts `00`-`05` and `pilot_common.py` with their saved stdout (not for `00_preflight_quota.py`), the raw counts of every circuit (`raw_counts_*.json`), the job mapping (`job_mapping_pilot.json`), the results (`pilot_results.json`) and a figure. |
+| `main_reproduction/pilot_dd_twirling/` | Supplementary pilot 2 (dynamical decoupling and gate twirling): pre-registered design (`PREREGISTRATION.md`), the same pair list, scripts `00`-`05` (`01_resolution.py` computes the resolution of the design) and `ddtw_common.py` with their saved stdout (not for `00_preflight_quota.py`), the raw counts of every circuit (`raw_counts_*.json`), the job mapping (`job_mapping_ddtw.json`), the results (`pilot_ddtw_results.json`) and a figure. |
 | `hardware/` | Submission scripts `06` and `08`; job-to-pair mappings (`job_pair_mapping.json`, `job_mapping_zfeaturemap_ablation.json`); completed-pair records (`completed_pairs*.txt`, one row per kernel entry: type, i, j, value); calibration snapshots, the per-job calibration record and the saved noise model (`calibration/`); record checks (`verify_pair_records.py`, `job_usage_audit.py`, `calibration_regimes_audit.py`, `circuit_resources_audit.py`) with their saved outputs. |
 | `manuscript/assets/` | Numbers (`numbers.tex`), tables and figures generated from the saved outputs by `main_reproduction/15_paper_assets.py`. |
 
@@ -110,6 +113,15 @@ Steps that need an IBM Quantum account: `04_noisy_sim.py` in pull mode, `09_abla
 and the `hardware/*_audit.py` scripts. All results derived from hardware are stored (`hardware/completed_pairs*.txt`, `main_reproduction/K_*_hardware_*.npy`),
 so the analysis steps that use them run offline. Credentials are not stored in this repository; the scripts read them from the `IBM_QUANTUM_TOKEN`
 environment variable or from an account saved with `QiskitRuntimeService.save_account`.
+
+Supplementary pilots (separate from the main results; the analyses run offline from the stored raw counts):
+
+```bash
+cd main_reproduction/pilot_mitigation && python 01_select_pairs.py && python 04_analyze_pilot.py
+cd ../pilot_dd_twirling && python 01_resolution.py && python 04_analyze_pilot.py
+```
+
+In each pilot folder, `04_analyze_pilot.py` reads the `raw_counts_*.json` files (pilot 1 also `hardware/completed_pairs.txt`) and writes the results file and a figure; `01_resolution.py` of pilot 2 reads the raw counts of pilot 1; the stored `*_output.txt` files are the stdout of these scripts. `00_preflight_quota.py`, `02_compile_check.py`, `03_run_pilot.py` and `05_verify_independent.py` need an IBM Quantum account (`05_verify_independent.py` re-fetches the stored counts from the service). `15_paper_assets.py` and `17_independent_verification.py` read the pilot results, job mappings and raw counts for the macros of the supplementary pilots, so both pilot folders must be present when they run.
 
 ## Notes
 

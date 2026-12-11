@@ -1,0 +1,13 @@
+backend ibm_marrakesh: operational=True, pending jobs=0
+pair circuit: depth=73 ops={'rz': 70, 'sx': 28, 'cz': 10, 'measure': 4} qubits=[0, 1, 2, 3]  -> check 1a (as the main run): PASS
+noiseless all-zeros probability of the compiled circuit against the exact kernel, 10 pairs: worst |difference| = 4.23e-12  -> check 1b: PASS
+control circuit tau=20 us (delay used 19.97 us): ops={'sx': 2, 'delay': 1, 'measure': 1} qubits=[2] -> ok
+control circuit tau=50 us (delay used 49.98 us): ops={'sx': 2, 'delay': 1, 'measure': 1} qubits=[2] -> ok
+control circuit tau=100 us (delay used 99.97 us): ops={'sx': 2, 'delay': 1, 'measure': 1} qubits=[2] -> ok
+check 2 (control circuits): PASS
+arm base : validates; intended options present in what is sent: True; {'default_shots': 1024, 'dynamical_decoupling': {'enable': False}, 'twirling': {'enable_gates': False, 'enable_measure': False}}
+arm dd   : validates; intended options present in what is sent: True; {'default_shots': 1024, 'dynamical_decoupling': {'enable': True, 'sequence_type': 'XpXm'}, 'twirling': {'enable_gates': False, 'enable_measure': False}}
+arm tw   : validates; intended options present in what is sent: True; {'default_shots': 1024, 'dynamical_decoupling': {'enable': False}, 'twirling': {'enable_gates': True, 'enable_measure': False, 'num_randomizations': 16, 'shots_per_randomization': 64}}
+arm ddtw : validates; intended options present in what is sent: True; {'default_shots': 1024, 'dynamical_decoupling': {'enable': True, 'sequence_type': 'XpXm'}, 'twirling': {'enable_gates': True, 'enable_measure': False, 'num_randomizations': 16, 'shots_per_randomization': 64}}
+check 3 (option sets): PASS
+ALL PASS

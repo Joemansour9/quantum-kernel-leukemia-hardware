@@ -86,8 +86,8 @@ def main():
     assert y.isna().sum() == 0, "missing labels"
     assert full_expr.shape == (72, 7129), full_expr.shape
 
-    # Basic preprocessing per Golub-derived pipelines: floor negative/near-zero
-    # intensities (microarray noise floor), then log-transform.
+    # Raw intensities are background-subtracted and many are negative or near zero;
+    # values below 1 are set to 1 so that the logarithm is defined, then log10 is applied.
     X = full_expr.clip(lower=1)
     X = np.log10(X)
 

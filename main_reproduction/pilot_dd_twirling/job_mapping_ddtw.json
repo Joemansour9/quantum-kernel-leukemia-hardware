@@ -1,0 +1,580 @@
+{
+ "_note": "DD / gate-twirling pilot job mapping, written automatically.",
+ "backend": "ibm_marrakesh",
+ "account": "personal",
+ "jobs": [
+  {
+   "label": "live_base",
+   "job_id": "db15q7hb694s73drrbf0",
+   "tag": "project7-pilotddtw-personal-wP2-live-base",
+   "kind": "pairs",
+   "dd": false,
+   "tw": false,
+   "n_pubs": 10,
+   "shots_per_pub": 1024,
+   "submitted_utc": "2026-10-04T14:05:18+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": false
+    },
+    "twirling": {
+     "enable_gates": false,
+     "enable_measure": false
+    }
+   },
+   "usage_s": 5,
+   "timestamps": {
+    "created": "2026-10-04T14:05:18.313495Z",
+    "finished": "2026-10-04T14:05:29.897115Z",
+    "running": "2026-10-04T14:05:19.380584Z"
+   },
+   "span_types": {
+    "DoubleSliceSpan": 1
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "live_dd",
+   "job_id": "db15qb3id5ic73eqmg6g",
+   "tag": "project7-pilotddtw-personal-wP2-live-dd",
+   "kind": "pairs",
+   "dd": true,
+   "tw": false,
+   "n_pubs": 10,
+   "shots_per_pub": 1024,
+   "submitted_utc": "2026-10-04T14:05:33+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "dynamical_decoupling": {
+     "enable": true,
+     "sequence_type": "XpXm"
+    },
+    "twirling": {
+     "enable_gates": false,
+     "enable_measure": false
+    },
+    "default_shots": 1024
+   },
+   "usage_s": 5,
+   "timestamps": {
+    "created": "2026-10-04T14:05:33.00549Z",
+    "finished": "2026-10-04T14:05:43.707527Z",
+    "running": "2026-10-04T14:05:34.595116Z"
+   },
+   "span_types": {
+    "DoubleSliceSpan": 1
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "live_tw",
+   "job_id": "db15qejid5ic73eqmgeg",
+   "tag": "project7-pilotddtw-personal-wP2-live-tw",
+   "kind": "pairs",
+   "dd": false,
+   "tw": true,
+   "n_pubs": 10,
+   "shots_per_pub": 1024,
+   "submitted_utc": "2026-10-04T14:05:46+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": false
+    },
+    "twirling": {
+     "enable_gates": true,
+     "enable_measure": false,
+     "num_randomizations": 16,
+     "shots_per_randomization": 64
+    }
+   },
+   "usage_s": 5,
+   "timestamps": {
+    "created": "2026-10-04T14:05:46.788157Z",
+    "finished": "2026-10-04T14:06:00.865755Z",
+    "running": "2026-10-04T14:05:47.780964Z"
+   },
+   "span_types": {
+    "TwirledSliceSpanV2": 1
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "live_ddtw",
+   "job_id": "db15qiqvog1s73fhmil0",
+   "tag": "project7-pilotddtw-personal-wP2-live-ddtw",
+   "kind": "pairs",
+   "dd": true,
+   "tw": true,
+   "n_pubs": 10,
+   "shots_per_pub": 1024,
+   "submitted_utc": "2026-10-04T14:06:03+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": true,
+     "sequence_type": "XpXm"
+    },
+    "twirling": {
+     "enable_gates": true,
+     "enable_measure": false,
+     "num_randomizations": 16,
+     "shots_per_randomization": 64
+    }
+   },
+   "usage_s": 5,
+   "timestamps": {
+    "created": "2026-10-04T14:06:03.598755Z",
+    "finished": "2026-10-04T14:06:15.115611Z",
+    "running": "2026-10-04T14:06:04.903273Z"
+   },
+   "span_types": {
+    "TwirledSliceSpanV2": 1
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "pc_ddoff",
+   "job_id": "db15qmjid5ic73eqmgv0",
+   "tag": "project7-pilotddtw-personal-wP2-pc-ddoff",
+   "kind": "control",
+   "dd": false,
+   "tw": false,
+   "n_pubs": 3,
+   "shots_per_pub": 4096,
+   "submitted_utc": "2026-10-04T14:06:18+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": false
+    },
+    "twirling": {
+     "enable_gates": false,
+     "enable_measure": false
+    }
+   },
+   "usage_s": 6,
+   "timestamps": {
+    "created": "2026-10-04T14:06:18.057512Z",
+    "finished": "2026-10-04T14:06:26.901061Z",
+    "running": "2026-10-04T14:06:19.037765Z"
+   },
+   "span_types": {
+    "DoubleSliceSpan": 1
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00",
+   "control_delays_us": [
+    19.968000000000004,
+    49.984,
+    99.968
+   ]
+  },
+  {
+   "label": "pc_ddon",
+   "job_id": "db15qp9b694s73drrcng",
+   "tag": "project7-pilotddtw-personal-wP2-pc-ddon",
+   "kind": "control",
+   "dd": true,
+   "tw": false,
+   "n_pubs": 3,
+   "shots_per_pub": 4096,
+   "submitted_utc": "2026-10-04T14:06:29+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "sequence_type": "XpXm",
+     "enable": true
+    },
+    "twirling": {
+     "enable_gates": false,
+     "enable_measure": false
+    }
+   },
+   "usage_s": 6,
+   "timestamps": {
+    "created": "2026-10-04T14:06:29.938489Z",
+    "finished": "2026-10-04T14:06:39.497891Z",
+    "running": "2026-10-04T14:06:31.02912Z"
+   },
+   "span_types": {
+    "DoubleSliceSpan": 1
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00",
+   "control_delays_us": [
+    19.968000000000004,
+    49.984,
+    99.968
+   ]
+  },
+  {
+   "label": "am1",
+   "job_id": "db15s62vog1s73fhmm5g",
+   "tag": "project7-pilotddtw-personal-wP2-am1",
+   "kind": "assignment",
+   "dd": false,
+   "tw": false,
+   "n_pubs": 16,
+   "shots_per_pub": 8192,
+   "submitted_utc": "2026-10-04T14:09:28+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": false
+    },
+    "twirling": {
+     "enable_gates": false,
+     "enable_measure": false
+    }
+   },
+   "usage_s": 37,
+   "timestamps": {
+    "created": "2026-10-04T14:09:28.177312Z",
+    "finished": "2026-10-04T14:10:26.871655Z",
+    "running": "2026-10-04T14:09:29.237775Z"
+   },
+   "span_types": {
+    "DoubleSliceSpan": 1
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "base_r1",
+   "job_id": "db15slivog1s73fhmn10",
+   "tag": "project7-pilotddtw-personal-wP2-base-r1-pairs0-200",
+   "kind": "pairs",
+   "dd": false,
+   "tw": false,
+   "n_pubs": 200,
+   "shots_per_pub": 1024,
+   "submitted_utc": "2026-10-04T14:10:30+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": false
+    },
+    "twirling": {
+     "enable_measure": false,
+     "enable_gates": false
+    }
+   },
+   "usage_s": 57,
+   "timestamps": {
+    "created": "2026-10-04T14:10:30.836797Z",
+    "finished": "2026-10-04T14:12:17.152648Z",
+    "running": "2026-10-04T14:10:32.064773Z"
+   },
+   "span_types": {
+    "DoubleSliceSpan": 2
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "dd_r1",
+   "job_id": "db15thavog1s73fhmoug",
+   "tag": "project7-pilotddtw-personal-wP2-dd-r1-pairs0-200",
+   "kind": "pairs",
+   "dd": true,
+   "tw": false,
+   "n_pubs": 200,
+   "shots_per_pub": 1024,
+   "submitted_utc": "2026-10-04T14:12:22+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "twirling": {
+     "enable_gates": false,
+     "enable_measure": false
+    },
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": true,
+     "sequence_type": "XpXm"
+    }
+   },
+   "usage_s": 58,
+   "timestamps": {
+    "created": "2026-10-04T14:12:21.978468Z",
+    "finished": "2026-10-04T14:13:56.165766Z",
+    "running": "2026-10-04T14:12:24.132256Z"
+   },
+   "span_types": {
+    "DoubleSliceSpan": 2
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "tw_r1",
+   "job_id": "db15ua1b694s73drrkeg",
+   "tag": "project7-pilotddtw-personal-wP2-tw-r1-pairs0-200",
+   "kind": "pairs",
+   "dd": false,
+   "tw": true,
+   "n_pubs": 200,
+   "shots_per_pub": 1024,
+   "submitted_utc": "2026-10-04T14:14:01+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": false
+    },
+    "twirling": {
+     "enable_gates": true,
+     "enable_measure": false,
+     "num_randomizations": 16,
+     "shots_per_randomization": 64
+    }
+   },
+   "usage_s": 63,
+   "timestamps": {
+    "created": "2026-10-04T14:14:01.042343Z",
+    "finished": "2026-10-04T14:15:24.006191Z",
+    "running": "2026-10-04T14:14:02.516422Z"
+   },
+   "span_types": {
+    "TwirledSliceSpanV2": 2
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "ddtw_r1",
+   "job_id": "db15v09b694s73drrlk0",
+   "tag": "project7-pilotddtw-personal-wP2-ddtw-r1-pairs0-200",
+   "kind": "pairs",
+   "dd": true,
+   "tw": true,
+   "n_pubs": 200,
+   "shots_per_pub": 1024,
+   "submitted_utc": "2026-10-04T14:15:29+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": true,
+     "sequence_type": "XpXm"
+    },
+    "twirling": {
+     "enable_gates": true,
+     "enable_measure": false,
+     "num_randomizations": 16,
+     "shots_per_randomization": 64
+    }
+   },
+   "usage_s": 63,
+   "timestamps": {
+    "created": "2026-10-04T14:15:29.343413Z",
+    "finished": "2026-10-04T14:17:22.029254Z",
+    "running": "2026-10-04T14:15:30.708714Z"
+   },
+   "span_types": {
+    "TwirledSliceSpanV2": 2
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "base_r2",
+   "job_id": "db15vtjid5ic73eqms7g",
+   "tag": "project7-pilotddtw-personal-wP2-base-r2-pairs0-200",
+   "kind": "pairs",
+   "dd": false,
+   "tw": false,
+   "n_pubs": 200,
+   "shots_per_pub": 1024,
+   "submitted_utc": "2026-10-04T14:17:26+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": false
+    },
+    "twirling": {
+     "enable_measure": false,
+     "enable_gates": false
+    }
+   },
+   "usage_s": 57,
+   "timestamps": {
+    "created": "2026-10-04T14:17:26.262691Z",
+    "finished": "2026-10-04T14:18:33.84282Z",
+    "running": "2026-10-04T14:17:28.318409Z"
+   },
+   "span_types": {
+    "DoubleSliceSpan": 2
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "dd_r2",
+   "job_id": "db160fmegvvc73bh6s9g",
+   "tag": "project7-pilotddtw-personal-wP2-dd-r2-pairs0-200",
+   "kind": "pairs",
+   "dd": true,
+   "tw": false,
+   "n_pubs": 200,
+   "shots_per_pub": 1024,
+   "submitted_utc": "2026-10-04T14:18:38+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": true,
+     "sequence_type": "XpXm"
+    },
+    "twirling": {
+     "enable_gates": false,
+     "enable_measure": false
+    }
+   },
+   "usage_s": 58,
+   "timestamps": {
+    "created": "2026-10-04T14:18:38.16037Z",
+    "finished": "2026-10-04T14:19:56.897634Z",
+    "running": "2026-10-04T14:18:41.093776Z"
+   },
+   "span_types": {
+    "DoubleSliceSpan": 2
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "tw_r2",
+   "job_id": "db1614eegvvc73bh6td0",
+   "tag": "project7-pilotddtw-personal-wP2-tw-r2-pairs0-200",
+   "kind": "pairs",
+   "dd": false,
+   "tw": true,
+   "n_pubs": 200,
+   "shots_per_pub": 1024,
+   "submitted_utc": "2026-10-04T14:20:01+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": false
+    },
+    "twirling": {
+     "num_randomizations": 16,
+     "shots_per_randomization": 64,
+     "enable_gates": true,
+     "enable_measure": false
+    }
+   },
+   "usage_s": 63,
+   "timestamps": {
+    "created": "2026-10-04T14:20:01.348088Z",
+    "finished": "2026-10-04T14:21:21.689056Z",
+    "running": "2026-10-04T14:20:02.910173Z"
+   },
+   "span_types": {
+    "TwirledSliceSpanV2": 2
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "ddtw_r2",
+   "job_id": "db161peegvvc73bh6ufg",
+   "tag": "project7-pilotddtw-personal-wP2-ddtw-r2-pairs0-200",
+   "kind": "pairs",
+   "dd": true,
+   "tw": true,
+   "n_pubs": 200,
+   "shots_per_pub": 1024,
+   "submitted_utc": "2026-10-04T14:21:25+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "dynamical_decoupling": {
+     "enable": true,
+     "sequence_type": "XpXm"
+    },
+    "twirling": {
+     "enable_gates": true,
+     "enable_measure": false,
+     "num_randomizations": 16,
+     "shots_per_randomization": 64
+    },
+    "default_shots": 1024
+   },
+   "usage_s": 63,
+   "timestamps": {
+    "created": "2026-10-04T14:21:25.946037Z",
+    "finished": "2026-10-04T14:23:05.239228Z",
+    "running": "2026-10-04T14:21:27.297872Z"
+   },
+   "span_types": {
+    "TwirledSliceSpanV2": 2
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "am2",
+   "job_id": "db162j6egvvc73bh6vog",
+   "tag": "project7-pilotddtw-personal-wP2-am2",
+   "kind": "assignment",
+   "dd": false,
+   "tw": false,
+   "n_pubs": 16,
+   "shots_per_pub": 8192,
+   "submitted_utc": "2026-10-04T14:23:08+00:00",
+   "status": "DONE",
+   "problems": [],
+   "tag_verified": true,
+   "options_echo": {
+    "default_shots": 1024,
+    "dynamical_decoupling": {
+     "enable": false
+    },
+    "twirling": {
+     "enable_gates": false,
+     "enable_measure": false
+    }
+   },
+   "usage_s": 37,
+   "timestamps": {
+    "created": "2026-10-04T14:23:08.83765Z",
+    "finished": "2026-10-04T14:23:51.723581Z",
+    "running": "2026-10-04T14:23:10.029288Z"
+   },
+   "span_types": {
+    "DoubleSliceSpan": 1
+   },
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  }
+ ]
+}

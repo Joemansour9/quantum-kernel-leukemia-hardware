@@ -1,0 +1,13 @@
+saved replicates: MAD = 0.0339, 0.0345, 0.0349
+per-pair sampling SD of |x - e|, averaged over pairs (root mean variance): 0.0131
+(a) SE of one replicate's MAD, sampling noise only: s = 0.00092
+    registered design (2 baseline vs 2 treatment replicates): SE(Rbar) = sqrt(s^2/2 + s^2/2) = s = 0.00092
+(b) null emulation, replicate A as 'treatment', other two as baseline: Rbar = +0.00084, pair-bootstrap SE (1 vs 2 replicates) = 0.00116
+(b) null emulation, replicate B as 'treatment', other two as baseline: Rbar = -0.00008, pair-bootstrap SE (1 vs 2 replicates) = 0.00111
+(b) null emulation, replicate C as 'treatment', other two as baseline: Rbar = -0.00076, pair-bootstrap SE (1 vs 2 replicates) = 0.00113
+    mean bootstrap SE (1 vs 2): 0.00113; scaled to the registered 2 vs 2 design (variance 1 vs 2 is 1.5 s^2, 2 vs 2 is 1.0 s^2): 0.00093
+
+expected SE(Rbar) of the registered design (larger of the two): 0.00093
+smallest reduction that passes the registered 2-SE criterion: 2 x SE = 0.00185 (mean absolute deviation units)
+for scale: the saved replicates' MAD is about 0.0344, so this is 5.4 % of it
+expected spread (SD of the two per-replicate reductions) under no difference: about s x sqrt(2/pi) = 0.00074

@@ -242,6 +242,96 @@ chk("BiasZZbigLo", min(big), 3); chk("BiasZZbigHi", max(big), 3)
 q1 = [r["qubits"]["1"]["readout_error"] for r in cj]
 chk("QoneReadMax", max(q1), 4); chk("QoneReadMin", min(q1), 4)
 
+# ------------------------------------------------------------ supplementary pilots: every pilot number from the raw counts
+# Uses only the raw count files, the pair list, the exact/noisy kernel arrays, the main-run pair records and the job records;
+# no pilot script and no pilot results file is read or imported.
+from datetime import datetime, timedelta, timezone
+import math
+PL1, PL2 = f"{D}/pilot_mitigation", f"{D}/pilot_dd_twirling"
+pl_rows = list(csv.reader(open(f"{PL2}/pilot_pairs.csv")))[1:]
+pl_ij = [(int(r[0]), int(r[1])) for r in pl_rows]
+Kex_pl = np.load(f"{D}/K_train_ideal_scale005.npy")
+pl_e = np.array([Kex_pl[i, j] for i, j in pl_ij])
+assert np.allclose(pl_e, [float(r[3]) for r in pl_rows], rtol=0, atol=1e-15)
+chk("PilNpairs", len(pl_ij), exact=True)
+
+
+def pl_counts(path):
+    return np.array([p["counts"] for p in json.load(open(path))["pubs"]], dtype=float)
+
+
+def pl_assignment(c1, c2):
+    tot = c1 + c2
+    return (tot / tot.sum(axis=1, keepdims=True)).T
+
+
+# readout pilot: replicates A, B, C = pubs 16-215, 216-415, 416-615; assignment sets = pubs 0-15 and 616-631
+c1 = pl_counts(f"{PL1}/raw_counts_batch.json")
+A1 = pl_assignment(c1[0:16], c1[616:632])
+reps1 = [c1[16 + 200 * r:216 + 200 * r] / 1024 for r in range(3)]
+raw1 = [np.abs(p[:, 0] - pl_e).mean() for p in reps1]
+cor1 = [np.abs(p @ np.linalg.inv(A1)[0] - pl_e).mean() for p in reps1]
+chk("PilReadNrep", len(reps1), exact=True)
+chk("PilReadRawMAD", np.mean(raw1), 4); chk("PilReadCorrMAD", np.mean(cor1), 4)
+chk("PilReadRedPct", round(100 * (np.mean(raw1) - np.mean(cor1)) / np.mean(raw1)), exact=True)
+
+# main run on the same pairs, from the archived pair records (not from the assembled matrix)
+pl_main = {}
+for r_ in csv.reader(open(f"{HW}/completed_pairs.txt")):
+    if r_ and r_[0] == "train_train":
+        pl_main[(int(r_[1]), int(r_[2]))] = float(r_[3])
+pl_hw = np.array([pl_main[p] for p in pl_ij])
+Kns_pl = np.load(f"{D}/K_train_noisy.npy")
+pl_ns = np.array([Kns_pl[i, j] for i, j in pl_ij])
+s_main = (pl_hw - pl_e).mean()
+s_read = np.mean([(p[:, 0] - pl_e).mean() for p in reps1])
+chk("PilResidCommon", (pl_hw - pl_ns).mean(), 4)
+
+# DD / twirling pilot
+raw2 = {(a, r): pl_counts(f"{PL2}/raw_counts_{a}_r{r}.json") / 1024 for a in ("base", "dd", "tw", "ddtw") for r in (1, 2)}
+mad2 = {k: np.abs(v[:, 0] - pl_e).mean() for k, v in raw2.items()}
+bm_ = (mad2[("base", 1)] + mad2[("base", 2)]) / 2
+chk("PilBaseMAD", bm_, 4)
+s_base = np.mean([(raw2[("base", r)][:, 0] - pl_e).mean() for r in (1, 2)])
+for arm, nm_ in (("dd", "DDd"), ("tw", "Twd"), ("ddtw", "Bothd")):
+    for r, w in ((1, "One"), (2, "Two")):
+        chk(f"Pil{nm_}{w}", abs(mad2[(arm, r)] - bm_), 4)
+chk("PilScatTw", np.abs(raw2[("tw", 1)][:, 0] - raw2[("tw", 2)][:, 0]).mean(), 4)
+chk("PilScatBoth", np.abs(raw2[("ddtw", 1)][:, 0] - raw2[("ddtw", 2)][:, 0]).mean(), 4)
+
+
+def pl_ref(pv, n=1024):                              # exact two-sample sampling reference: mean over pairs of E|X - Y| / n, X, Y ~ Binomial(n, p)
+    k = np.arange(n + 1)
+    lg = np.array([math.lgamma(n + 1) - math.lgamma(i + 1) - math.lgamma(n - i + 1) for i in k])
+    tot = 0.0
+    for p in pv:
+        pm = np.exp(lg + k * math.log(p) + (n - k) * math.log(1 - p))
+        tot += float((np.outer(pm, pm) * np.abs(k[:, None] - k[None, :])).sum()) / n
+    return tot / len(pv)
+
+
+chk("PilScatRef", pl_ref(pl_e), 4)
+A2 = pl_assignment(pl_counts(f"{PL2}/raw_counts_am1.json"), pl_counts(f"{PL2}/raw_counts_am2.json"))
+cor2 = np.mean([np.abs(raw2_p @ np.linalg.inv(A2)[0] - pl_e).mean() for raw2_p in (raw2[("base", 1)], raw2[("base", 2)])])
+chk("PilSessBRedPct", round(100 * (bm_ - cor2) / bm_), exact=True)
+pc_on, pc_off = pl_counts(f"{PL2}/raw_counts_pc_ddon.json"), pl_counts(f"{PL2}/raw_counts_pc_ddoff.json")
+chk("PilCtrlOn", pc_on[1][1] / pc_on[1].sum(), 2); chk("PilCtrlOff", pc_off[1][1] / pc_off[1].sum(), 2)
+sess_ = [s_main, s_read, s_base]
+chk("SessMain", s_main, 4); chk("SessRead", s_read, 4); chk("SessBase", s_base, 4); chk("SessRange", max(sess_) - min(sess_), 4)
+
+# job records: job counts from the number of raw-count files, dates, usage and calibration from the job mappings
+pl_files = lambda d: sorted(f for f in os.listdir(d) if f.startswith("raw_counts_"))
+chk("PilJobsRead", len(pl_files(PL1)), exact=True); chk("PilJobsDD", len(pl_files(PL2)), exact=True)
+pl_m1 = json.load(open(f"{PL1}/job_mapping_pilot.json"))["jobs"]; pl_m2 = json.load(open(f"{PL2}/job_mapping_ddtw.json"))["jobs"]
+assert len(pl_m1) == len(pl_files(PL1)) and len(pl_m2) == len(pl_files(PL2))
+day_ = lambda j: (datetime.strptime(j["timestamps"]["created"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc) + timedelta(hours=10)).strftime("%Y-%m-%d")
+assert len({day_(j) for j in pl_m1}) == 1 and len({day_(j) for j in pl_m2}) == 1
+chk("PilDateRead", day_(pl_m1[0]), exact=True); chk("PilDateDD", day_(pl_m2[0]), exact=True)
+chk("PilUsage", sum(int(j["usage_s"]) for j in pl_m1 + pl_m2), exact=True)
+assert len({j["calibration_last_update"] for j in pl_m1 + pl_m2}) == 1
+chk("PilCalTs", (pl_m1 + pl_m2)[0]["calibration_last_update"][:19], exact=True)
+chk("PilCtrlTau", round([j for j in pl_m2 if j["label"] == "pc_ddon"][0]["control_delays_us"][1]), exact=True)
+
 # ------------------------------------------------------------ report
 bad = [r for r in results if not r[3]]
 print(f"independent recomputation: {len(results)} checks, {len(bad)} mismatches")

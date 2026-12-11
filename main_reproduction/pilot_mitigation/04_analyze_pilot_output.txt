@@ -1,0 +1,46 @@
+=== per replicate (200 pairs; deviation = value minus exact kernel) ===
+  A: raw  mean signed -0.0319  MAD 0.0339   |  corrected  mean signed -0.0250  MAD 0.0277   reduction R = +0.0062
+  B: raw  mean signed -0.0326  MAD 0.0345   |  corrected  mean signed -0.0258  MAD 0.0284   reduction R = +0.0060
+  C: raw  mean signed -0.0335  MAD 0.0349   |  corrected  mean signed -0.0266  MAD 0.0287   reduction R = +0.0062
+
+=== decision (primary: direct inversion, pooled assignment matrix; bootstrap B=5000, seed 7, singular resamples 0) ===
+  R_A, R_B, R_C = +0.0062, +0.0060, +0.0062; mean reduction +0.0061; bootstrap SE 0.0005; spread across replicates (SD) 0.0001; 95% interval [+0.0051, +0.0072]
+  criterion 1 (R > 0 in all three): True;  2 (mean > SE): True;  3 (mean > spread): True  ->  CLEARLY HELPS
+
+=== sensitivity checks (no decision role) ===
+  S1 clipped to [0,1]: R = +0.0062, +0.0060, +0.0062; mean +0.0061
+  S2 nonnegative unit-sum least squares: R = +0.0061, +0.0060, +0.0062; mean +0.0061
+  AM1 only: R = +0.0058, +0.0057, +0.0058; mean +0.0058; SE 0.0006; spread 0.0001  ->  CLEARLY HELPS
+  AM2 only: R = +0.0065, +0.0064, +0.0065; mean +0.0065; SE 0.0007; spread 0.0001  ->  CLEARLY HELPS
+
+=== scatter control: replicates of the same raw measurement ===
+  raw A vs B (primary control): |MAD diff| 0.0006 (bootstrap SE 0.0009); entry-wise mean |diff| 0.0154 (SE 0.0009) vs analytic reference 0.01417 (p = exact) / 0.01469 (p = mean of A, B, C) -> consistent with shot noise (not above reference + 2 SE)
+  raw A vs C (descriptive): |MAD diff| 0.0011 (bootstrap SE 0.0010); entry-wise mean |diff| 0.0158 (SE 0.0009) vs analytic reference 0.01417 (p = exact) / 0.01469 (p = mean of A, B, C) -> consistent with shot noise (not above reference + 2 SE)
+  raw B vs C (descriptive): |MAD diff| 0.0005 (bootstrap SE 0.0008); entry-wise mean |diff| 0.0155 (SE 0.0009) vs analytic reference 0.01417 (p = exact) / 0.01469 (p = mean of A, B, C) -> consistent with shot noise (not above reference + 2 SE)
+
+=== assignment matrix ===
+  pooled: condition number 1.053; smallest singular value 0.9520; mean diagonal 0.9774; largest off-diagonal entry 0.0108
+  AM1: condition number 1.053; smallest singular value 0.9522; mean diagonal 0.9777; largest off-diagonal entry 0.0112
+  AM2: condition number 1.053; smallest singular value 0.9515; mean diagonal 0.9771; largest off-diagonal entry 0.0111
+  regularization applied: none (direct inversion)
+  drift check AM1 vs AM2: largest |entry difference| 0.0046; Frobenius norm of the difference 0.0147; entries tested 124; largest |z| 2.99; entries with |z| > 3: 0 (about 0.7 expected by chance) -> no evidence of readout drift
+
+=== corrected distributions ===
+  fraction of corrected 16-outcome distributions with any entry below -1e-12: 0.533 (320 of 600)
+  fraction of corrected all-zeros values outside [0, 1]: 0.000 (0 of 600)
+
+=== by exact-kernel bin (mean over the three replicates; 25 pairs per bin) ===
+  bin  exact range           raw signed   raw MAD   corr signed  corr MAD
+  0    0.016-0.125   -0.0026     0.0093    -0.0021      0.0091
+  1    0.132-0.240   -0.0070     0.0114    -0.0048      0.0108
+  2    0.254-0.374   -0.0188     0.0207    -0.0146      0.0181
+  3    0.375-0.493   -0.0285     0.0286    -0.0226      0.0233
+  4    0.499-0.617   -0.0405     0.0414    -0.0328      0.0346
+  5    0.624-0.741   -0.0439     0.0439    -0.0342      0.0350
+  6    0.745-0.865   -0.0567     0.0567    -0.0452      0.0452
+  7    0.871-0.973   -0.0634     0.0634    -0.0503      0.0503
+
+=== cross-session reference: the same 200 pairs in the main run ===
+  main run: mean signed -0.0319, MAD 0.0330;  pilot raw (mean of A, B, C): mean signed -0.0327, MAD 0.0335;  mean |pilot raw mean - main| 0.0136
+
+wrote pilot_results.json and pilot_deviation_vs_exact.png

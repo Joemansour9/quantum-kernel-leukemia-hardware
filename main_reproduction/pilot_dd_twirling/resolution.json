@@ -1,0 +1,7 @@
+{
+ "s_single_replicate_MAD_sampling_only": 0.0009240508212125738,
+ "SE_boot_1v2_mean": 0.0011349016182054738,
+ "SE_boot_2v2_scaled": 0.0009266432909541129,
+ "SE_design": 0.0009266432909541129,
+ "min_resolvable_reduction_2SE": 0.0018532865819082258
+}

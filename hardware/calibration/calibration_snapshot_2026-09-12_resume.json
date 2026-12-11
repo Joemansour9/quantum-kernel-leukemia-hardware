@@ -1,7 +1,7 @@
 {
  "_note": "Backend properties (IBMBackend.properties) retrieved before the final batches were submitted; calibration timestamp in last_update_date.",
  "backend": "ibm_marrakesh",
- "pulled_at": "2026-09-12 (resume session)",
+ "pulled_at": "2026-09-12 (before the final batches)",
  "actual_last_update_date": "2026-09-12T05:31:16+10:00",
  "num_qubits": 156,
  "per_qubit": [

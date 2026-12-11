@@ -1,0 +1,28 @@
+PASS  saved raw counts equal the service's stored counts for every pub of the 10 analysed jobs
+PASS  tags and option echo as intended for all 10 jobs (baseline arms echo DD and twirling disabled)
+PASS  twirled spans appear in exactly the twirled arms
+PASS  pub counts, shots per pub (1024; 8192 for the overlay), pair order and parameter values as registered
+PASS  job-input circuits: 10 CZ, depth 73, qubits 0 to 3 (sampled pubs of every pair job)
+PASS  a calibration timestamp is recorded for every analysed job
+PASS  cumulative QPU time of the pilot (live test included) is below 900 s
+PASS  MAD and mean signed deviation of every arm and replicate
+PASS  dd: R_1, R_2, Rbar and spread recomputed
+PASS  dd: bootstrap SE 0.00095 (this script) against 0.00095 (analysis), within 10 %
+PASS  dd: 95% interval [-0.0070, -0.0033] against [-0.0070, -0.0033] (endpoints within 0.0005)
+PASS  dd: classification recomputed ('increases') equals the analysis ('increases')
+PASS  tw: R_1, R_2, Rbar and spread recomputed
+PASS  tw: bootstrap SE 0.00098 (this script) against 0.00100 (analysis), within 10 %
+PASS  tw: 95% interval [-0.0083, -0.0045] against [-0.0083, -0.0044] (endpoints within 0.0005)
+PASS  tw: classification recomputed ('no resolved difference') equals the analysis ('no resolved difference')
+PASS  ddtw: R_1, R_2, Rbar and spread recomputed
+PASS  ddtw: bootstrap SE 0.00090 (this script) against 0.00089 (analysis), within 10 %
+PASS  ddtw: 95% interval [-0.0053, -0.0017] against [-0.0052, -0.0017] (endpoints within 0.0005)
+PASS  ddtw: classification recomputed ('no resolved difference') equals the analysis ('no resolved difference')
+PASS  analytic two-sample reference (double sum over the binomial pmf)
+PASS  entry-wise replicate scatter of every arm
+PASS  per-bin profile (signed deviation and MAD, 8 bins x 4 arms)
+PASS  highest-similarity bin: treatment minus baseline MAD
+PASS  overlay: readout-corrected MAD and signed deviation of every arm and replicate (np.linalg.solve)
+PASS  overlay: condition number
+
+26 of 26 checks passed

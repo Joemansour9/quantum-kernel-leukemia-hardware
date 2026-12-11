@@ -1,0 +1,17 @@
+backend ibm_marrakesh: operational=True, pending jobs=0, qubits=156
+pinned layout   : depth=73 ops={'rz': 70, 'sx': 28, 'cz': 10, 'measure': 4} physical qubits=[0, 1, 2, 3]
+check 1 (matches the main run: 10 CZ, depth 73, gate counts, qubits 0-3): PASS
+unpinned (main-run settings) in this session: depth=73 ops={'rz': 70, 'sx': 28, 'cz': 10, 'measure': 4} physical qubits=[0, 1, 2, 3]
+  pair ( 0,17) bin 0: compiled-circuit noiseless P(0000) = 0.054887444892   main-pipeline exact kernel = 0.054887444892
+  pair ( 0,27) bin 1: compiled-circuit noiseless P(0000) = 0.135833875396   main-pipeline exact kernel = 0.135833875396
+  pair ( 0,12) bin 2: compiled-circuit noiseless P(0000) = 0.290630992290   main-pipeline exact kernel = 0.290630992291
+  pair ( 0,39) bin 3: compiled-circuit noiseless P(0000) = 0.409982442804   main-pipeline exact kernel = 0.409982442803
+  pair ( 1,36) bin 4: compiled-circuit noiseless P(0000) = 0.554016490541   main-pipeline exact kernel = 0.554016490541
+  pair ( 0,47) bin 5: compiled-circuit noiseless P(0000) = 0.668698064127   main-pipeline exact kernel = 0.668698064132
+  pair ( 1,28) bin 6: compiled-circuit noiseless P(0000) = 0.851774727776   main-pipeline exact kernel = 0.851774727780
+  pair ( 0,20) bin 7: compiled-circuit noiseless P(0000) = 0.962331425222   main-pipeline exact kernel = 0.962331425222
+  pair (19,23) bin 0: compiled-circuit noiseless P(0000) = 0.015754250168   main-pipeline exact kernel = 0.015754250167
+  pair (16,21) bin 7: compiled-circuit noiseless P(0000) = 0.972598856220   main-pipeline exact kernel = 0.972598856222
+check 2 (compiled circuit reproduces the exact kernel, 10 pairs, worst |difference| = 4.23e-12): PASS
+assignment circuits: 16 compiled; physical qubits [0, 1, 2, 3] ; ops of s=0: {'measure': 4} ; ops of s=15: {'x': 4, 'measure': 4}
+shots per assignment circuit: 8192 (backend maximum: n/a )

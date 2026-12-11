@@ -1,7 +1,7 @@
 """
 For every hardware job in both job-mapping files, look up (via the service) when it started running and the
 backend calibration in effect at that time (IBMBackend.properties(datetime=...)), and record T1/T2/readout error
-of physical qubits 0-3 and the CZ error of the couplings (0,1), (1,2), (2,3). Read-only, no quota use.
+of physical qubits 0-3 and the CZ error of the couplings (0,1), (1,2), (2,3). Read-only; uses no QPU time.
 Output: calibration_regimes_audit_output.txt and calibration/calibration_in_effect_per_job.json.
 """
 import json, os

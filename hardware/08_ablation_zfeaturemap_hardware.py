@@ -32,7 +32,7 @@ MAIN_DIR = os.path.join(os.path.dirname(DATA_DIR), "main_reproduction")
 ANGLE_SCALE = float(open(f"{MAIN_DIR}/chosen_angle_scale.txt").read().strip())
 COMPLETED_FILE = f"{DATA_DIR}/completed_pairs_zfeaturemap_ablation.txt"
 MAPPING_FILE = f"{DATA_DIR}/job_mapping_zfeaturemap_ablation.json"
-SECONDS_PER_CIRCUIT = 0.285  # estimated from earlier batches of 100+ circuits
+SECONDS_PER_CIRCUIT = 0.285  # seconds per circuit, measured over batches of 100+ circuits
 
 
 def train_train_pairs(n_train):

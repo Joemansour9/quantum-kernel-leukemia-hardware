@@ -1,0 +1,56 @@
+=== jobs and calibration in effect ===
+  base_r1  DONE  usage 57 s  spans {'DoubleSliceSpan': 2}  calibration 2026-10-04 23:19:31+10:00
+  dd_r1    DONE  usage 58 s  spans {'DoubleSliceSpan': 2}  calibration 2026-10-04 23:19:31+10:00
+  tw_r1    DONE  usage 63 s  spans {'TwirledSliceSpanV2': 2}  calibration 2026-10-04 23:19:31+10:00
+  ddtw_r1  DONE  usage 63 s  spans {'TwirledSliceSpanV2': 2}  calibration 2026-10-04 23:19:31+10:00
+  base_r2  DONE  usage 57 s  spans {'DoubleSliceSpan': 2}  calibration 2026-10-04 23:19:31+10:00
+  dd_r2    DONE  usage 58 s  spans {'DoubleSliceSpan': 2}  calibration 2026-10-04 23:19:31+10:00
+  tw_r2    DONE  usage 63 s  spans {'TwirledSliceSpanV2': 2}  calibration 2026-10-04 23:19:31+10:00
+  ddtw_r2  DONE  usage 63 s  spans {'TwirledSliceSpanV2': 2}  calibration 2026-10-04 23:19:31+10:00
+  am1      DONE  usage 37 s  spans {'DoubleSliceSpan': 1}  calibration 2026-10-04 23:19:31+10:00
+  am2      DONE  usage 37 s  spans {'DoubleSliceSpan': 1}  calibration 2026-10-04 23:19:31+10:00
+distinct calibration timestamps over the arm jobs and overlay jobs: 1
+
+=== primary metric: MAD of the raw all-zeros frequency (200 pairs), and mean signed deviation ===
+  baseline             MAD 0.0415, 0.0417    signed -0.0402, -0.0403
+  DD (XpXm)            MAD 0.0459, 0.0476    signed -0.0447, -0.0466
+  gate twirling        MAD 0.0524, 0.0434    signed -0.0514, -0.0430
+  DD + gate twirling   MAD 0.0506, 0.0396    signed -0.0501, -0.0386
+  baseline mean MAD 0.0416
+
+=== decision rule (bootstrap B=5000, seed 11, pairs resampled, paired; criteria: R_i > 0 in both replicates, Rbar > 2 SE, Rbar > spread) ===
+  DD (XpXm)            R_1, R_2 = -0.0043, -0.0060; Rbar -0.0052; SE 0.0010; 2 SE 0.0019; spread 0.0012; 95% interval [-0.0070, -0.0033]  ->  INCREASES
+  gate twirling        R_1, R_2 = -0.0108, -0.0018; Rbar -0.0063; SE 0.0010; 2 SE 0.0020; spread 0.0064; 95% interval [-0.0083, -0.0044]  ->  NO RESOLVED DIFFERENCE
+  DD + gate twirling   R_1, R_2 = -0.0090, +0.0020; Rbar -0.0035; SE 0.0009; 2 SE 0.0018; spread 0.0078; 95% interval [-0.0052, -0.0017]  ->  NO RESOLVED DIFFERENCE
+  (a positive Rbar means the arm's MAD is below the baseline's; three comparisons, no multiplicity correction)
+
+=== per-bin profile: mean signed deviation / MAD, mean over the two replicates (25 pairs per bin) ===
+  bin  exact range                    baseline               DD (XpXm)           gate twirling      DD + gate twirling
+  0    0.016-0.125         -0.0017 / 0.0074        -0.0005 / 0.0077        -0.0038 / 0.0077        -0.0047 / 0.0085
+  1    0.132-0.240         -0.0100 / 0.0147        -0.0127 / 0.0147        -0.0153 / 0.0160        -0.0134 / 0.0155
+  2    0.254-0.374         -0.0181 / 0.0184        -0.0259 / 0.0259        -0.0273 / 0.0283        -0.0276 / 0.0276
+  3    0.375-0.493         -0.0326 / 0.0326        -0.0438 / 0.0438        -0.0389 / 0.0389        -0.0378 / 0.0378
+  4    0.499-0.617         -0.0476 / 0.0476        -0.0544 / 0.0544        -0.0520 / 0.0520        -0.0523 / 0.0523
+  5    0.624-0.741         -0.0577 / 0.0577        -0.0629 / 0.0629        -0.0686 / 0.0686        -0.0626 / 0.0626
+  6    0.745-0.865         -0.0713 / 0.0713        -0.0763 / 0.0763        -0.0824 / 0.0824        -0.0718 / 0.0718
+  7    0.871-0.973         -0.0831 / 0.0831        -0.0883 / 0.0883        -0.0894 / 0.0894        -0.0844 / 0.0844
+  highest-similarity bin (7), treatment minus baseline mean absolute deviation (negative = lower), bootstrap over the 25 pairs:
+    DD (XpXm)            +0.0052 (bootstrap SE 0.0025)
+    gate twirling        +0.0063 (bootstrap SE 0.0023)
+    DD + gate twirling   +0.0013 (bootstrap SE 0.0026)
+
+=== replicate scatter per arm (entry-wise mean |replicate 1 - replicate 2|, 200 pairs) ===
+  analytic two-sample sampling reference (exact binomial, p = exact kernel value): 0.01417
+  baseline             0.0127 (bootstrap SE 0.0008)  consistent with sampling noise
+  DD (XpXm)            0.0144 (bootstrap SE 0.0008)  consistent with sampling noise
+  gate twirling        0.0186 (bootstrap SE 0.0010)  ADDS VARIANCE (above the reference by more than 2 SE)
+  DD + gate twirling   0.0185 (bootstrap SE 0.0010)  ADDS VARIANCE (above the reference by more than 2 SE)
+
+=== overlay (descriptive): readout correction, pooled assignment matrix measured under baseline options ===
+  condition number 1.055; mean diagonal 0.9770; drift between the two halves: largest |z| 4.06, entries with |z| > 3: 3 of 119
+  baseline             corrected MAD 0.0361, 0.0364   signed -0.0347, -0.0347
+  DD (XpXm)            corrected MAD 0.0405, 0.0423   signed -0.0392, -0.0411
+  gate twirling        corrected MAD 0.0471, 0.0379   signed -0.0460, -0.0374
+  DD + gate twirling   corrected MAD 0.0452, 0.0340   signed -0.0446, -0.0329
+
+wrote pilot_ddtw_results.json and pilot_ddtw_deviation_vs_exact.png

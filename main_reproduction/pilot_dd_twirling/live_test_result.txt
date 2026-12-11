@@ -1,0 +1,12 @@
+live base : tag verified True; options echoed {'default_shots': 1024, 'dynamical_decoupling': {'enable': False}, 'twirling': {'enable_gates': False, 'enable_measure': False}}; spans {'DoubleSliceSpan': 1}; max |raw - exact| 0.107; usage 5 s for 10 pubs -> c = max(0.285, (5 - 3) / 10) = 0.285 s per pub; problems: none; ok
+live dd   : tag verified True; options echoed {'dynamical_decoupling': {'enable': True, 'sequence_type': 'XpXm'}, 'twirling': {'enable_gates': False, 'enable_measure': False}, 'default_shots': 1024}; spans {'DoubleSliceSpan': 1}; max |raw - exact| 0.080; usage 5 s for 10 pubs -> c = max(0.285, (5 - 3) / 10) = 0.285 s per pub; problems: none; ok
+live tw   : tag verified True; options echoed {'default_shots': 1024, 'dynamical_decoupling': {'enable': False}, 'twirling': {'enable_gates': True, 'enable_measure': False, 'num_randomizations': 16, 'shots_per_randomization': 64}}; spans {'TwirledSliceSpanV2': 1}; max |raw - exact| 0.105; usage 5 s for 10 pubs -> c = max(0.285, (5 - 3) / 10) = 0.285 s per pub; problems: none; ok
+live ddtw : tag verified True; options echoed {'default_shots': 1024, 'dynamical_decoupling': {'enable': True, 'sequence_type': 'XpXm'}, 'twirling': {'enable_gates': True, 'enable_measure': False, 'num_randomizations': 16, 'shots_per_randomization': 64}}; spans {'TwirledSliceSpanV2': 1}; max |raw - exact| 0.119; usage 5 s for 10 pubs -> c = max(0.285, (5 - 3) / 10) = 0.285 s per pub; problems: none; ok
+per-job cost (s): base 60, dd 60, tw 60, ddtw 60
+projected batch (8 arm jobs): P = 480 s (8.0 min); overlay jobs add 79 s; with overlay 559 s (9.3 min); limit 900 s
+positive control (qubit 2, sx - delay - sx; no decoherence would give P(1) = 1):
+   delay   20.0 us: P(1) DD off 0.7815, DD on 0.8926, difference +0.1111 (SE 0.0081) -> DD helps
+   delay   50.0 us: P(1) DD off 0.3525, DD on 0.7053, difference +0.3528 (SE 0.0103) -> DD helps
+   delay  100.0 us: P(1) DD off 0.2869, DD on 0.4797, difference +0.1929 (SE 0.0105) -> DD helps
+POSITIVE CONTROL: PASS
+LIVE TEST: PASS

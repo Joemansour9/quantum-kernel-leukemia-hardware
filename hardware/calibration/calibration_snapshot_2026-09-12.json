@@ -1,7 +1,7 @@
 {
  "_note": "Backend properties (IBMBackend.properties) retrieved on 2026-09-12.",
  "backend": "ibm_marrakesh",
- "pulled_at": "2026-09-12 (session date)",
+ "pulled_at": "2026-09-12",
  "actual_last_update_date": "2026-09-12T04:31:25+10:00",
  "num_qubits": 156,
  "per_qubit": [

@@ -1,0 +1,23 @@
+PASS  raw counts file equals the service's stored counts for all pubs (632 of 632)
+PASS  every pub's counts sum to its shots
+PASS  shots: 8192 for pubs 0-15 and 616-631, 1024 for pubs 16-615
+PASS  job tag and pub count as recorded in the mapping
+PASS  replicate A: raw and corrected mean signed deviation and MAD
+PASS  replicate B: raw and corrected mean signed deviation and MAD
+PASS  replicate C: raw and corrected mean signed deviation and MAD
+PASS  reductions R_A, R_B, R_C and their mean
+PASS  spread of the reduction across replicates (SD, n - 1)
+PASS  entry-wise mean |A - B|
+PASS  |MAD_A - MAD_B|
+PASS  analytic two-sample reference, p = exact (double sum over the binomial pmf)
+PASS  analytic two-sample reference, p = mean of A, B, C
+PASS  pooled condition number and smallest singular value
+PASS  AM1 and AM2 condition numbers
+PASS  drift check: entries tested, largest |z|, count above 3
+PASS  drift check: largest entry difference
+PASS  fraction of corrected distributions with a negative entry; corrected values outside [0, 1]
+PASS  bootstrap SE of the mean reduction: this script 0.00052, analysis 0.00053 (within 10 %)
+PASS  95 % interval of the mean reduction: this script [0.0051, 0.0072], analysis [0.0051, 0.0072] (endpoints within 0.0005)
+PASS  decision rule recomputed from this script's quantities
+
+21 of 21 checks passed

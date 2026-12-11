@@ -1,0 +1,72 @@
+{
+ "job_label": "live_pairs",
+ "outcome_index": "integer value of the returned bitstring (qubit 0 = least significant bit)",
+ "pubs": [
+  {
+   "pub": 0,
+   "shots": 1024,
+   "counts": [
+    19,
+    4,
+    17,
+    6,
+    15,
+    8,
+    33,
+    3,
+    42,
+    74,
+    473,
+    15,
+    207,
+    14,
+    69,
+    25
+   ]
+  },
+  {
+   "pub": 1,
+   "shots": 1024,
+   "counts": [
+    516,
+    27,
+    16,
+    36,
+    29,
+    15,
+    119,
+    13,
+    25,
+    5,
+    52,
+    2,
+    129,
+    5,
+    24,
+    11
+   ]
+  },
+  {
+   "pub": 2,
+   "shots": 1024,
+   "counts": [
+    910,
+    12,
+    21,
+    18,
+    23,
+    4,
+    18,
+    1,
+    8,
+    0,
+    0,
+    0,
+    7,
+    1,
+    1,
+    0
+   ]
+  }
+ ]
+}

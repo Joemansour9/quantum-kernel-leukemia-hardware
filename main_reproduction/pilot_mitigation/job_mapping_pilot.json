@@ -1,0 +1,112 @@
+{
+ "_note": "Readout-correction pilot job mapping, written automatically.",
+ "backend": "ibm_marrakesh",
+ "account": "personal",
+ "jobs": [
+  {
+   "label": "live_pairs",
+   "job_id": "db15aq3id5ic73eqlin0",
+   "tag": "project7-pilotmit-personal-wP-live-3pairs",
+   "n_pubs": 3,
+   "pub_ranges": {
+    "pairs": [
+     [
+      19,
+      23
+     ],
+     [
+      20,
+      44
+     ],
+     [
+      16,
+      21
+     ]
+    ]
+   },
+   "submitted_utc": "2026-10-04T13:32:24+00:00",
+   "status": "DONE",
+   "tag_verified": true,
+   "confirmed_inputs": {
+    "n_pubs_fetched": 3,
+    "problems": []
+   },
+   "usage_s": 3,
+   "timestamps": {
+    "created": "2026-10-04T13:32:24.400726Z",
+    "finished": "2026-10-04T13:32:43.689128Z",
+    "running": "2026-10-04T13:32:25.956218Z"
+   },
+   "counts_as_expected": true,
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "live_am",
+   "job_id": "db15aqeegvvc73bh5i90",
+   "tag": "project7-pilotmit-personal-wP-live-am0-8192sh",
+   "n_pubs": 1,
+   "pub_ranges": {
+    "state": 0
+   },
+   "submitted_utc": "2026-10-04T13:32:25+00:00",
+   "status": "DONE",
+   "tag_verified": true,
+   "confirmed_inputs": {
+    "n_pubs_fetched": 1,
+    "problems": []
+   },
+   "usage_s": 4,
+   "timestamps": {
+    "created": "2026-10-04T13:32:25.614348Z",
+    "finished": "2026-10-04T13:32:34.178115Z",
+    "running": "2026-10-04T13:32:27.615711Z"
+   },
+   "counts_as_expected": true,
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  },
+  {
+   "label": "batch",
+   "job_id": "db15b5ivog1s73fhll00",
+   "tag": "project7-pilotmit-personal-wP-amABC-pairs0-200",
+   "n_pubs": 632,
+   "pub_ranges": {
+    "AM1": [
+     0,
+     16
+    ],
+    "A": [
+     16,
+     216
+    ],
+    "B": [
+     216,
+     416
+    ],
+    "C": [
+     416,
+     616
+    ],
+    "AM2": [
+     616,
+     632
+    ],
+    "pairs_file": "pilot_pairs.csv (each replicate runs the 200 pairs in file order)"
+   },
+   "submitted_utc": "2026-10-04T13:33:10+00:00",
+   "status": "DONE",
+   "tag_verified": true,
+   "confirmed_inputs": {
+    "n_pubs_fetched": 632,
+    "problems": []
+   },
+   "usage_s": 235,
+   "timestamps": {
+    "created": "2026-10-04T13:33:10.153508Z",
+    "finished": "2026-10-04T13:37:22.868212Z",
+    "running": "2026-10-04T13:33:12.053727Z"
+   },
+   "counts_as_expected": true,
+   "calibration_last_update": "2026-10-04 23:19:31+10:00"
+  }
+ ]
+}
